@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_LecternInspect>Linked archives: {0}/2 • Metamagic aspect synergy: {1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>Supports nearby Mentor's Lecterns (+learning &amp; research aura).</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>Study {0}</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} studied the Heirloom Grimoire and gained Heirloom Insight!</TM_AAc_GrimoireStudied>
+</LanguageData>

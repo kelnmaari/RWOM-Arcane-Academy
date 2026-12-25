@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef>
+    <defName>TM_AAc_LessonBuffHD</defName>
+    <label>arcane lecture</label>
+    <description>Inspired by a recent lecture at the Mentor's Lectern. Boosts research speed and learning rate.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.92, 0.80, 0.42)</defaultLabelColor>
+    <isBad>false</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.8</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ResearchSpeed>0.20</ResearchSpeed>
+          <GlobalLearningFactor>0.15</GlobalLearningFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AAc_LegacyInsightHD</defName>
+    <label>heirloom insight</label>
+    <description>Enlightened by an Heirloom Grimoire. Grants a lasting boost to learning, research, and mental clarity.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.55, 0.86, 0.98)</defaultLabelColor>
+    <isBad>false</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.5</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ResearchSpeed>0.30</ResearchSpeed>
+          <GlobalLearningFactor>0.25</GlobalLearningFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AAc_MentorLectern</defName>
+    <label>mentor's lectern</label>
+    <description>An ornate mahogany-and-brass lectern that radiates scholarly focus to nearby colonists, granting Intellectual XP and the Arcane Lecture buff. Amplified by nearby Archive Bookcases and Unknown Aspects from RWoM: Metamagic.</description>
+    <thingClass>TorannMagic.ArcaneAcademy.Building_MentorLectern</thingClass>
+    <tickerType>Normal</tickerType>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>Buildings/ArcaneAcademy/MentorLectern</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.15)</drawSize>
+      <shadowData><volume>(1.8,0.5,0.8)</volume></shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <statBases>
+      <MaxHitPoints>170</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>55</WoodLog>
+      <Steel>20</Steel>
+      <RawMagicyte>25</RawMagicyte>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+    <specialDisplayRadius>5.5</specialDisplayRadius>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AAc_ArchiveBookcase</defName>
+    <label>archive bookcase</label>
+    <description>A carved arcane bookshelf stocked with gilded spell tomes. Boosts nearby Mentor's Lecterns and beautifies study rooms.</description>
+    <thingClass>TorannMagic.ArcaneAcademy.Building_ArchiveBookcase</thingClass>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>Buildings/ArcaneAcademy/ArchiveBookcase</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,1.15)</drawSize>
+      <shadowData><volume>(1.8,0.6,0.8)</volume></shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.65</fillPercent>
+    <statBases>
+      <MaxHitPoints>180</MaxHitPoints>
+      <WorkToBuild>1400</WorkToBuild>
+      <Flammability>0.6</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>65</WoodLog>
+      <RawMagicyte>15</RawMagicyte>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AAc_HeirloomGrimoire</defName>
+    <label>heirloom grimoire</label>
+    <description>A sapphire-bound heirloom spellbook inscribed with accumulated arcane wisdom. Right-click with a colonist to study it for Heirloom Insight and Intellectual XP.</description>
+    <graphicData>
+      <texPath>Things/Item/ArcaneAcademy/HeirloomGrimoire</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>220</MarketValue>
+      <Mass>1.0</Mass>
+      <Flammability>0.5</Flammability>
+      <MaxHitPoints>80</MaxHitPoints>
+    </statBases>
+    <stackLimit>5</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="TorannMagic.ArcaneAcademy.CompProperties_HeirloomGrimoire">
+        <intellectualXp>1800</intellectualXp>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>TM_AAc_TranscribeGrimoire</defName>
+    <label>transcribe heirloom grimoire</label>
+    <description>Bind an Heirloom Grimoire using Manaweave and Raw Magicyte to preserve colony knowledge.</description>
+    <jobString>Transcribing heirloom grimoire.</jobString>
+    <workAmount>2400</workAmount>
+    <workSpeedStat>ResearchSpeed</workSpeedStat>
+    <recipeUsers>
+      <li>SimpleResearchBench</li>
+      <li>HiTechResearchBench</li>
+    </recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_Manaweave</li></thingDefs></filter><count>10</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>30</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>TM_Manaweave</li>
+        <li>RawMagicyte</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <TM_AAc_HeirloomGrimoire>1</TM_AAc_HeirloomGrimoire>
+    </products>
+  </RecipeDef>
+</Defs>

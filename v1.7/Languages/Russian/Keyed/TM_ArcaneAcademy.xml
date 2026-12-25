@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_LecternInspect>Архивов рядом: {0}/2 • Синергия с Metamagic: {1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>Усиливает ближайшую кафедру наставника (бонус обучения и исследований).</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>Изучить: {0}</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} изучает фамильный гримуар и получает «Наследное озарение»!</TM_AAc_GrimoireStudied>
+</LanguageData>

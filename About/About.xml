@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RWoM: Arcane Academy</name>
+  <author>HUGINN (RWoM original author: Torann)</author>
+  <packageId>huginn.rwom.arcaneacademy</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.7.2.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Torann.ARimworldOfMagic</packageId>
+      <displayName>A RimWorld of Magic: Aetheric</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3823345404</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>huginn.rwom.core</li>
+    <li>Torann.ARimworldOfMagic</li>
+    <li>huginn.rwom.metamagic</li>
+  </loadAfter>
+  <description>[b]RWoM: Arcane Academy[/b] brings mentorship, arcane archives, and heirloom knowledge to your colony:
+[list]
+[*][b]Mentor's Lectern (2x1)[/b]: periodically radiates scholarly inspiration to nearby colonists (+Research Speed, +Global Learning Factor) and transcribes Heirloom Grimoires from experienced pawns.
+[*][b]Archive Bookcase (2x1)[/b]: amplifies nearby lecterns (+30% lesson potency) and unlocks soft synergy with [b]RWoM: Metamagic[/b] when Unknown Aspects are stored nearby.
+[*][b]Heirloom Grimoire[/b]: a crafted or inscribed spellbook that transfers lasting insight and Intellectual XP to the next generation of colonists.
+[/list]
+Languages: English, Russian.</description>
+</ModMetaData>
