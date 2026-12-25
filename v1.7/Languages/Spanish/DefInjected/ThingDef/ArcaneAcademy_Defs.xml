@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_MentorLectern.label>atril de mentor</TM_AAc_MentorLectern.label>
+  <TM_AAc_MentorLectern.description>Otorga a los colonos cercanos una bonificación de investigación, aprendizaje y experiencia en Intelecto. Se potencia con archivos y Aspectos desconocidos de RWoM: Metamagic.</TM_AAc_MentorLectern.description>
+  <TM_AAc_ArchiveBookcase.label>estantería de archivo</TM_AAc_ArchiveBookcase.label>
+  <TM_AAc_ArchiveBookcase.description>Refuerza el atril de mentor más cercano y embellece la sala de estudio.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_HeirloomGrimoire.label>grimorio familiar</TM_AAc_HeirloomGrimoire.label>
+  <TM_AAc_HeirloomGrimoire.description>Reliquia de conocimiento. Al estudiarlo otorga «Perspicacia ancestral» y experiencia en Intelecto.</TM_AAc_HeirloomGrimoire.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_MentorLectern.label>eğitmen kürsüsü</TM_AAc_MentorLectern.label>
+  <TM_AAc_MentorLectern.description>Yakındaki kolonistlere araştırma, öğrenme ve Zekâ deneyimi bonusu verir. Arşivler ve RWoM: Metamagic'teki Bilinmeyen Aspektlerle güçlenir.</TM_AAc_MentorLectern.description>
+  <TM_AAc_ArchiveBookcase.label>arşiv kitaplığı</TM_AAc_ArchiveBookcase.label>
+  <TM_AAc_ArchiveBookcase.description>Yakındaki eğitmen kürsüsünü güçlendirir ve çalışma salonunu süsler.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_HeirloomGrimoire.label>yadigâr grimoire</TM_AAc_HeirloomGrimoire.label>
+  <TM_AAc_HeirloomGrimoire.description>Bilgi yadigârı. İncelendiğinde «Yadigâr Sezgisi» ve Zekâ deneyimi kazandırır.</TM_AAc_HeirloomGrimoire.description>
+</LanguageData>

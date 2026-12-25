@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_LecternInspect>Підключені архіви: {0}/2 • Синергія аспектів метамагії: {1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>Підсилює сусідні Кафедри наставника (+аура навчання й досліджень).</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>Вивчити {0}</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} вивчив Родинний гримуар і отримав Родинне осяяння!</TM_AAc_GrimoireStudied>
+</LanguageData>

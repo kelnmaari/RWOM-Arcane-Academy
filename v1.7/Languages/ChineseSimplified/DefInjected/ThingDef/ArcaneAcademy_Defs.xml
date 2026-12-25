@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_MentorLectern.label>导师讲台</TM_AAc_MentorLectern.label>
+  <TM_AAc_MentorLectern.description>为附近殖民者提供研究加成、学习加成与智识经验。可由档案柜及 RWoM: Metamagic 的未知星相进一步强化。</TM_AAc_MentorLectern.description>
+  <TM_AAc_ArchiveBookcase.label>档案书柜</TM_AAc_ArchiveBookcase.label>
+  <TM_AAc_ArchiveBookcase.description>强化附近的导师讲台，并为讲学大厅增添装饰。</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_HeirloomGrimoire.label>传世魔典</TM_AAc_HeirloomGrimoire.label>
+  <TM_AAc_HeirloomGrimoire.description>蕴含知识的遗物。研读后可获得“传世洞察”与智识经验。</TM_AAc_HeirloomGrimoire.description>
+</LanguageData>

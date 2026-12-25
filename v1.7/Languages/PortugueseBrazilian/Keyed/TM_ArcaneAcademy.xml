@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_LecternInspect>Arquivos vinculados: {0}/2 • Sinergia de aspecto Metamagic: {1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>Dá suporte aos Púlpitos do Mentor próximos (aura de aprendizado e pesquisa).</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>Estudar {0}</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} estudou o Grimório de Herança e ganhou Intuição de Herança!</TM_AAc_GrimoireStudied>
+</LanguageData>

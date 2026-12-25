@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_MentorLectern.label>導師の演台</TM_AAc_MentorLectern.label>
+  <TM_AAc_MentorLectern.description>周囲の入植者に研究速度・学習速度のボーナスと知力経験値をもたらします。書庫本棚およびRWoM: Metamagicの「未知のアスペクト」によって強化されます。</TM_AAc_MentorLectern.description>
+  <TM_AAc_ArchiveBookcase.label>書庫の本棚</TM_AAc_ArchiveBookcase.label>
+  <TM_AAc_ArchiveBookcase.description>周囲の「導師の演台」を強化し、書斎を彩ります。</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_HeirloomGrimoire.label>伝承の魔導書</TM_AAc_HeirloomGrimoire.label>
+  <TM_AAc_HeirloomGrimoire.description>知識の遺物。研究すると「伝承の閃き」と知力経験値を得られます。</TM_AAc_HeirloomGrimoire.description>
+</LanguageData>

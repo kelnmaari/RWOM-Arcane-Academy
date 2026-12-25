@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_LecternInspect>Bağlı arşivler: {0}/2 • Metamagic aspekt sinerjisi: {1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>Yakındaki Eğitmen Kürsülerini destekler (+öğrenme &amp; araştırma aurası).</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>{0} incele</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} Yadigâr Grimoire'ı inceledi ve Yadigâr Sezgisi kazandı!</TM_AAc_GrimoireStudied>
+</LanguageData>

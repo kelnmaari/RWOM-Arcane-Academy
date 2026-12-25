@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_MentorLectern.label>púlpito do mentor</TM_AAc_MentorLectern.label>
+  <TM_AAc_MentorLectern.description>Concede aos colonos próximos um bônus de pesquisa, aprendizado e experiência em Inteligência. É amplificado por arquivos e Aspectos Desconhecidos de RWoM: Metamagic.</TM_AAc_MentorLectern.description>
+  <TM_AAc_ArchiveBookcase.label>estante de arquivo</TM_AAc_ArchiveBookcase.label>
+  <TM_AAc_ArchiveBookcase.description>Reforça o púlpito do mentor mais próximo e embeleza a sala de estudos.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_HeirloomGrimoire.label>grimório de herança</TM_AAc_HeirloomGrimoire.label>
+  <TM_AAc_HeirloomGrimoire.description>Uma relíquia de conhecimento. Ao ser estudado, concede «Intuição de Herança» e experiência em Inteligência.</TM_AAc_HeirloomGrimoire.description>
+</LanguageData>

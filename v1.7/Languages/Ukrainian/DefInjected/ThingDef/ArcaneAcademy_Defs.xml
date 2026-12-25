@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_MentorLectern.label>кафедра наставника</TM_AAc_MentorLectern.label>
+  <TM_AAc_MentorLectern.description>Надає найближчим колоністам бонус до досліджень, навчання та досвіду в Інтелекті. Підсилюється архівами та Невідомими аспектами з RWoM: Metamagic.</TM_AAc_MentorLectern.description>
+  <TM_AAc_ArchiveBookcase.label>книжкова шафа-архів</TM_AAc_ArchiveBookcase.label>
+  <TM_AAc_ArchiveBookcase.description>Підсилює найближчу кафедру наставника та прикрашає навчальну залу.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_HeirloomGrimoire.label>родинний гримуар</TM_AAc_HeirloomGrimoire.label>
+  <TM_AAc_HeirloomGrimoire.description>Реліквія знань. Під час вивчення дає «Родинне осяяння» та досвід в Інтелекті.</TM_AAc_HeirloomGrimoire.description>
+</LanguageData>

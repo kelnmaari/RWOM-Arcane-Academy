@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_LecternInspect>已连接档案柜：{0}/2 • 超魔星相共鸣：{1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>支援附近的导师讲台（提供学习与研究光环）。</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>研读 {0}</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} 研读了传世魔典，获得了传世洞察！</TM_AAc_GrimoireStudied>
+</LanguageData>

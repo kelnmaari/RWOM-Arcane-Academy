@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AAc_LecternInspect>連動書庫: {0}/2 • メタマジックのアスペクト相乗効果: {1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>周囲の「導師の演台」を強化します（学習・研究オーラ+）。</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>{0} を研究する</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} は伝承の魔導書を研究し、「伝承の閃き」を得ました！</TM_AAc_GrimoireStudied>
+</LanguageData>
