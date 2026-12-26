@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using RimWorld;
+using TorannMagic.ClassProgression;
 using Verse;
 
 namespace TorannMagic.ArcaneAcademy
@@ -73,6 +74,41 @@ namespace TorannMagic.ArcaneAcademy
             string baseStr = base.GetInspectString();
             string line = "TM_AAc_LecternInspect".Translate(Math.Min(archiveBonusCount, 2), metamagicAspectNear ? "✓" : "—");
             return string.IsNullOrEmpty(baseStr) ? line : baseStr + "\n" + line;
+        }
+
+        public override IEnumerable<FloatMenuOption> GetFloatMenuOptions(Pawn selPawn)
+        {
+            foreach (var opt in base.GetFloatMenuOptions(selPawn)) yield return opt;
+            if (!Spawned || Map == null || selPawn == null || !selPawn.IsColonistPlayerControlled) yield break;
+
+            var disciplines = MentorInitiation.GetAscendedMagicDisciplines(selPawn);
+            if (disciplines.Count == 0) yield break;
+
+            var colonists = Map.mapPawns.FreeColonistsSpawned;
+            for (int d = 0; d < disciplines.Count; d++)
+            {
+                string classId = disciplines[d];
+                string discLabel = MentorInitiation.GetDisciplineLabel(classId);
+                for (int i = 0; i < colonists.Count; i++)
+                {
+                    Pawn apprentice = colonists[i];
+                    if (!MentorInitiation.CanInitiate(selPawn, apprentice, classId)) continue;
+                    Pawn target = apprentice;
+                    string id = classId;
+                    string label = discLabel;
+                    yield return new FloatMenuOption(
+                        "TM_AAc_InitiateApprentice".Translate(target.LabelShortCap, label),
+                        () =>
+                        {
+                            if (MentorInitiation.TryInitiate(selPawn, target, id))
+                            {
+                                Messages.Message(
+                                    "TM_AAc_InitiatedMessage".Translate(selPawn.LabelShortCap, target.LabelShortCap, label),
+                                    target, MessageTypeDefOf.PositiveEvent, false);
+                            }
+                        });
+                }
+            }
         }
     }
 

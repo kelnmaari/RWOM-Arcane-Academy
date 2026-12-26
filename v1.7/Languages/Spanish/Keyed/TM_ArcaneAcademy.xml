@@ -4,4 +4,6 @@
   <TM_AAc_ArchiveInspect>Refuerza los atriles de mentor cercanos (+aura de aprendizaje e investigación).</TM_AAc_ArchiveInspect>
   <TM_AAc_StudyGrimoire>Estudiar {0}</TM_AAc_StudyGrimoire>
   <TM_AAc_GrimoireStudied>¡{0} estudió el Grimorio familiar y obtuvo Perspicacia ancestral!</TM_AAc_GrimoireStudied>
+  <TM_AAc_InitiateApprentice>Iniciar a {0} en {1} (Fundamentos)</TM_AAc_InitiateApprentice>
+  <TM_AAc_InitiatedMessage>¡{0} inició a {1} en {2} (Fundamentos)!</TM_AAc_InitiatedMessage>
 </LanguageData>

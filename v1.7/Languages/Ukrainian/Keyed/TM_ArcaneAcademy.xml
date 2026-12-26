@@ -4,4 +4,6 @@
   <TM_AAc_ArchiveInspect>Підсилює сусідні Кафедри наставника (+аура навчання й досліджень).</TM_AAc_ArchiveInspect>
   <TM_AAc_StudyGrimoire>Вивчити {0}</TM_AAc_StudyGrimoire>
   <TM_AAc_GrimoireStudied>{0} вивчив Родинний гримуар і отримав Родинне осяяння!</TM_AAc_GrimoireStudied>
+  <TM_AAc_InitiateApprentice>Посвятити {0} у «{1}» (Основи)</TM_AAc_InitiateApprentice>
+  <TM_AAc_InitiatedMessage>{0} посвятив(ла) {1} у «{2}» (Основи)!</TM_AAc_InitiatedMessage>
 </LanguageData>

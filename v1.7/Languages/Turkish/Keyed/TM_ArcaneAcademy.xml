@@ -4,4 +4,6 @@
   <TM_AAc_ArchiveInspect>Yakındaki Eğitmen Kürsülerini destekler (+öğrenme &amp; araştırma aurası).</TM_AAc_ArchiveInspect>
   <TM_AAc_StudyGrimoire>{0} incele</TM_AAc_StudyGrimoire>
   <TM_AAc_GrimoireStudied>{0} Yadigâr Grimoire'ı inceledi ve Yadigâr Sezgisi kazandı!</TM_AAc_GrimoireStudied>
+  <TM_AAc_InitiateApprentice>{0} kişisini {1} (Temel) yoluna başlat</TM_AAc_InitiateApprentice>
+  <TM_AAc_InitiatedMessage>{0}, {1} kişisini {2} (Temel) yoluna başlattı!</TM_AAc_InitiatedMessage>
 </LanguageData>

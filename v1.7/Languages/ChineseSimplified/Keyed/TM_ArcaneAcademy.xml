@@ -4,4 +4,6 @@
   <TM_AAc_ArchiveInspect>支援附近的导师讲台（提供学习与研究光环）。</TM_AAc_ArchiveInspect>
   <TM_AAc_StudyGrimoire>研读 {0}</TM_AAc_StudyGrimoire>
   <TM_AAc_GrimoireStudied>{0} 研读了传世魔典，获得了传世洞察！</TM_AAc_GrimoireStudied>
+  <TM_AAc_InitiateApprentice>引导 {0} 晋升至 {1}（基础）</TM_AAc_InitiateApprentice>
+  <TM_AAc_InitiatedMessage>{0} 已引导 {1} 晋升至 {2}（基础）！</TM_AAc_InitiatedMessage>
 </LanguageData>

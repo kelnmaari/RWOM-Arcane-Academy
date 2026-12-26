@@ -4,4 +4,6 @@
   <TM_AAc_ArchiveInspect>Apoia Atris de Mentor próximos (aura de aprendizagem e investigação).</TM_AAc_ArchiveInspect>
   <TM_AAc_StudyGrimoire>Estudar {0}</TM_AAc_StudyGrimoire>
   <TM_AAc_GrimoireStudied>{0} estudou o Grimório de Família e obteve Iluminação de Família!</TM_AAc_GrimoireStudied>
+  <TM_AAc_InitiateApprentice>Iniciar {0} em {1} (Fundação)</TM_AAc_InitiateApprentice>
+  <TM_AAc_InitiatedMessage>{0} iniciou {1} em {2} (Fundação)!</TM_AAc_InitiatedMessage>
 </LanguageData>
