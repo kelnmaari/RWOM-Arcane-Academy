@@ -6,4 +6,9 @@
   <TM_AAc_GrimoireStudied>{0} вивчив Родинний гримуар і отримав Родинне осяяння!</TM_AAc_GrimoireStudied>
   <TM_AAc_InitiateApprentice>Посвятити {0} у «{1}» (Основи)</TM_AAc_InitiateApprentice>
   <TM_AAc_InitiatedMessage>{0} посвятив(ла) {1} у «{2}» (Основи)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_LecternSynergies>Синергія з реліквією: {0} • Синергія зі стендом бестіарію: {1}</TM_AAc_LecternSynergies>
+  <TM_AAc_ArchiveProgress>Записи хроніки: {0}/{1}</TM_AAc_ArchiveProgress>
+  <TM_AAc_TranscribeLabel>Переписати родовий грімуар</TM_AAc_TranscribeLabel>
+  <TM_AAc_TranscribeDesc>Зібрати накопичені прориви класів, вузли Атласу та знахідки реліквій у родовий грімуар.</TM_AAc_TranscribeDesc>
+  <TM_AAc_ArchiveTranscribed>Архів завершив створення родового грімуара!</TM_AAc_ArchiveTranscribed>
 </LanguageData>

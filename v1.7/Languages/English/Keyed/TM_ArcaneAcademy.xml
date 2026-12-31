@@ -6,4 +6,9 @@
   <TM_AAc_GrimoireStudied>{0} studied the Heirloom Grimoire and gained Heirloom Insight!</TM_AAc_GrimoireStudied>
   <TM_AAc_InitiateApprentice>Initiate {0} into {1} (Foundation)</TM_AAc_InitiateApprentice>
   <TM_AAc_InitiatedMessage>{0} initiated {1} into {2} (Foundation)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_LecternSynergies>Relic aura synergy: {0} • Bestiary stand synergy: {1}</TM_AAc_LecternSynergies>
+  <TM_AAc_ArchiveProgress>Chronicle entries: {0}/{1}</TM_AAc_ArchiveProgress>
+  <TM_AAc_TranscribeLabel>Transcribe heirloom</TM_AAc_TranscribeLabel>
+  <TM_AAc_TranscribeDesc>Bind accumulated colony class breakthroughs, Atlas upgrades, and relic discoveries into an Heirloom Grimoire.</TM_AAc_TranscribeDesc>
+  <TM_AAc_ArchiveTranscribed>Archive completed an Heirloom Grimoire!</TM_AAc_ArchiveTranscribed>
 </LanguageData>

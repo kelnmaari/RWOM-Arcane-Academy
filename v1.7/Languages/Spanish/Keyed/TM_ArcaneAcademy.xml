@@ -6,4 +6,9 @@
   <TM_AAc_GrimoireStudied>¡{0} estudió el Grimorio familiar y obtuvo Perspicacia ancestral!</TM_AAc_GrimoireStudied>
   <TM_AAc_InitiateApprentice>Iniciar a {0} en {1} (Fundamentos)</TM_AAc_InitiateApprentice>
   <TM_AAc_InitiatedMessage>¡{0} inició a {1} en {2} (Fundamentos)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_LecternSynergies>Sinergia de reliquia: {0} • Sinergia de bestiario: {1}</TM_AAc_LecternSynergies>
+  <TM_AAc_ArchiveProgress>Entradas de crónica: {0}/{1}</TM_AAc_ArchiveProgress>
+  <TM_AAc_TranscribeLabel>Transcribir grimorio heredado</TM_AAc_TranscribeLabel>
+  <TM_AAc_TranscribeDesc>Reúne avances de clase, mejoras del Atlas y hallazgos de reliquias en un Grimorio Heredado.</TM_AAc_TranscribeDesc>
+  <TM_AAc_ArchiveTranscribed>¡El archivo completó un Grimorio Heredado!</TM_AAc_ArchiveTranscribed>
 </LanguageData>

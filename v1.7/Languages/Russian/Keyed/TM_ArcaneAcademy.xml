@@ -6,4 +6,9 @@
   <TM_AAc_GrimoireStudied>{0} изучает фамильный гримуар и получает «Наследное озарение»!</TM_AAc_GrimoireStudied>
   <TM_AAc_InitiateApprentice>Посвятить {0} в «{1}» (Основы)</TM_AAc_InitiateApprentice>
   <TM_AAc_InitiatedMessage>{0} посвятил(а) {1} в «{2}» (Основы)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_LecternSynergies>Синергия с реликвией: {0} • Синергия со стендом бестиария: {1}</TM_AAc_LecternSynergies>
+  <TM_AAc_ArchiveProgress>Записи хроники: {0}/{1}</TM_AAc_ArchiveProgress>
+  <TM_AAc_TranscribeLabel>Переписать фамильный гримуар</TM_AAc_TranscribeLabel>
+  <TM_AAc_TranscribeDesc>Собрать накопленные прорывы классов, узлы Атласа и находки реликвий в фамильный гримуар.</TM_AAc_TranscribeDesc>
+  <TM_AAc_ArchiveTranscribed>Архив завершил создание фамильного гримуара!</TM_AAc_ArchiveTranscribed>
 </LanguageData>

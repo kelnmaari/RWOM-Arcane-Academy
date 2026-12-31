@@ -6,4 +6,9 @@
   <TM_AAc_GrimoireStudied>{0} は伝承の魔導書を研究し、「伝承の閃き」を得ました！</TM_AAc_GrimoireStudied>
   <TM_AAc_InitiateApprentice>{0} に「{1}」（基礎）を伝授する</TM_AAc_InitiateApprentice>
   <TM_AAc_InitiatedMessage>{0} は {1} に「{2}」（基礎）を伝授しました！</TM_AAc_InitiatedMessage>
+  <TM_AAc_LecternSynergies>遺物シナジー：{0} • 魔獣図鑑スタンド：{1}</TM_AAc_LecternSynergies>
+  <TM_AAc_ArchiveProgress>記録蓄積：{0}/{1}</TM_AAc_ArchiveProgress>
+  <TM_AAc_TranscribeLabel>家伝のグリモワールを編纂</TM_AAc_TranscribeLabel>
+  <TM_AAc_TranscribeDesc>蓄積されたクラス昇格・アトラス強化・遺物発見を一冊の家伝グリモワールにまとめる。</TM_AAc_TranscribeDesc>
+  <TM_AAc_ArchiveTranscribed>書庫が家伝のグリモワールを完成させた！</TM_AAc_ArchiveTranscribed>
 </LanguageData>

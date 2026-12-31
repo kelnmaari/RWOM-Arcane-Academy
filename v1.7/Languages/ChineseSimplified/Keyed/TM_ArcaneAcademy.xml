@@ -6,4 +6,9 @@
   <TM_AAc_GrimoireStudied>{0} 研读了传世魔典，获得了传世洞察！</TM_AAc_GrimoireStudied>
   <TM_AAc_InitiateApprentice>引导 {0} 晋升至 {1}（基础）</TM_AAc_InitiateApprentice>
   <TM_AAc_InitiatedMessage>{0} 已引导 {1} 晋升至 {2}（基础）！</TM_AAc_InitiatedMessage>
+  <TM_AAc_LecternSynergies>遗物协同：{0} • 兽典展架协同：{1}</TM_AAc_LecternSynergies>
+  <TM_AAc_ArchiveProgress>档案记录：{0}/{1}</TM_AAc_ArchiveProgress>
+  <TM_AAc_TranscribeLabel>誊录传承魔导书</TM_AAc_TranscribeLabel>
+  <TM_AAc_TranscribeDesc>将积累的职业突破、星图升级与遗物发现装订成传承魔导书。</TM_AAc_TranscribeDesc>
+  <TM_AAc_ArchiveTranscribed>档案柜完成了传承魔导书！</TM_AAc_ArchiveTranscribed>
 </LanguageData>
