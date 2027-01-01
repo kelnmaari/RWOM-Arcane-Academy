@@ -1,14 +1,109 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <TM_AAc_LecternInspect>已连接档案柜：{0}/2 • 超魔星相共鸣：{1}</TM_AAc_LecternInspect>
-  <TM_AAc_ArchiveInspect>支援附近的导师讲台（提供学习与研究光环）。</TM_AAc_ArchiveInspect>
-  <TM_AAc_StudyGrimoire>研读 {0}</TM_AAc_StudyGrimoire>
-  <TM_AAc_GrimoireStudied>{0} 研读了传世魔典，获得了传世洞察！</TM_AAc_GrimoireStudied>
-  <TM_AAc_InitiateApprentice>引导 {0} 晋升至 {1}（基础）</TM_AAc_InitiateApprentice>
-  <TM_AAc_InitiatedMessage>{0} 已引导 {1} 晋升至 {2}（基础）！</TM_AAc_InitiatedMessage>
-  <TM_AAc_LecternSynergies>遗物协同：{0} • 兽典展架协同：{1}</TM_AAc_LecternSynergies>
-  <TM_AAc_ArchiveProgress>档案记录：{0}/{1}</TM_AAc_ArchiveProgress>
-  <TM_AAc_TranscribeLabel>誊录传承魔导书</TM_AAc_TranscribeLabel>
-  <TM_AAc_TranscribeDesc>将积累的职业突破、星图升级与遗物发现装订成传承魔导书。</TM_AAc_TranscribeDesc>
-  <TM_AAc_ArchiveTranscribed>档案柜完成了传承魔导书！</TM_AAc_ArchiveTranscribed>
+  <TM_AAc_LecternInspect>关联档案馆：{0}/2 • Metamagic 协同：{1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>强化附近的导师讲台（提升学习与研究光环）。</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>研读：{0}</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} 研读了传承典籍，获得了“传承洞见”！</TM_AAc_GrimoireStudied>
+  <TM_AAc_InitiateApprentice>将 {0} 启蒙为 {1}（基础）</TM_AAc_InitiateApprentice>
+  <TM_AAc_InitiatedMessage>{0} 将 {1} 启蒙为 {2}（基础）！</TM_AAc_InitiatedMessage>
+  <TM_AAc_FormBondOption>与 {0} 建立师徒契约（{1}）</TM_AAc_FormBondOption>
+  <TM_AAc_BondFormedMessage>{0} 开始在 {2} 中指导 {1}！</TM_AAc_BondFormedMessage>
+  <TM_AAc_BondExamReady>{0} 已完成实践训练，可以参加毕业考核！</TM_AAc_BondExamReady>
+  <TM_AAc_LecternSynergies>遗物光环协同：{0} • 异兽图鉴展台协同：{1}</TM_AAc_LecternSynergies>
+  <TM_AAc_ArchiveProgress>编年史条目：{0}/{1}</TM_AAc_ArchiveProgress>
+  <TM_AAc_TranscribeLabel>抄录传承魔导书</TM_AAc_TranscribeLabel>
+  <TM_AAc_TranscribeDesc>将殖民地积累的职业突破、图谱升级与遗物发现装订成传承魔导书。</TM_AAc_TranscribeDesc>
+  <TM_AAc_ArchiveTranscribed>档案馆已完成一本传承魔导书！</TM_AAc_ArchiveTranscribed>
+  <TM_AAc_TranscribeMasterLabel>抄录宗师典籍</TM_AAc_TranscribeMasterLabel>
+  <TM_AAc_TranscribeMasterDesc>消耗 {0} 点学院学识与编年史条目，装订带有传承加成的宗师典籍。</TM_AAc_TranscribeMasterDesc>
+  <TM_AAc_MasterFolioTranscribed>档案馆已完成一本宗师典籍！</TM_AAc_MasterFolioTranscribed>
+  <TM_AAc_LineageInspect>作者：{0} • 第 {1} 代 • 纪录 {2} • 连胜 x{3}</TM_AAc_LineageInspect>
+  <TM_AAc_LineageRecordBeat>{0} 刷新了传承纪录（第 {1} 代，评分 {2}）！</TM_AAc_LineageRecordBeat>
+  <TM_AAc_RoomRoleLine>房间职能：{0}</TM_AAc_RoomRoleLine>
+  <TM_AAc_ShortcutActive>校区隐藏协同已激活（论文耗时 -15%，光环增强）</TM_AAc_ShortcutActive>
+  <TM_AAc_Role_None>未分配</TM_AAc_Role_None>
+  <TM_AAc_Role_StudyHall>讲堂</TM_AAc_Role_StudyHall>
+  <TM_AAc_Role_Scriptorium>抄写室</TM_AAc_Role_Scriptorium>
+  <TM_AAc_Role_Gallery>奇物陈列室</TM_AAc_Role_Gallery>
+  <TM_AAc_Role_ElementalLab>元素实验室</TM_AAc_Role_ElementalLab>
+  <TM_AAc_InsightsLine>学院学识：{0} • 张力：{1}/100</TM_AAc_InsightsLine>
+  <TM_AAc_NeedInsights>需要 {0} 点学院学识。</TM_AAc_NeedInsights>
+  <TM_AAc_CooldownHours>冷却中（剩余 {0} 小时）。</TM_AAc_CooldownHours>
+  <TM_AAc_OpenLedgerLabel>学院总账</TM_AAc_OpenLedgerLabel>
+  <TM_AAc_OpenLedgerDesc>查看学院学识、师徒契约、宪章、传承纪录与支出选项。</TM_AAc_OpenLedgerDesc>
+  <TM_AAc_LedgerTitle>奥术学院总账</TM_AAc_LedgerTitle>
+  <TM_AAc_LedgerSummary>学识：{0}（累计：{1}） • 张力：{2}/100 • 传承连胜：x{3}</TM_AAc_LedgerSummary>
+  <TM_AAc_SpendSchoolBtn>投入档案馆（{0}）</TM_AAc_SpendSchoolBtn>
+  <TM_AAc_SpendSchoolDone>已将学识投入档案馆（+2 编年史条目）。</TM_AAc_SpendSchoolDone>
+  <TM_AAc_SpendExternalBtn>订购封印手稿（{0}）</TM_AAc_SpendExternalBtn>
+  <TM_AAc_SpendExternalDone>已通过学院交流订购一份封印手稿。</TM_AAc_SpendExternalDone>
+  <TM_AAc_RequireBondRiteToggle>导师启蒙仪式需要 3 点学识（更难）</TM_AAc_RequireBondRiteToggle>
+  <TM_AAc_SectionCharters>已激活学院宪章</TM_AAc_SectionCharters>
+  <TM_AAc_SectionBonds>师徒契约</TM_AAc_SectionBonds>
+  <TM_AAc_SectionLineage>传承纪录</TM_AAc_SectionLineage>
+  <TM_AAc_PickCharterLabel>选择宪章（3选1）</TM_AAc_PickCharterLabel>
+  <TM_AAc_PickCharterDesc>已达到学院里程碑。暂停游戏并从三项宪章中选择一项。</TM_AAc_PickCharterDesc>
+  <TM_AAc_CharterReadyMsg>奥术学院达成里程碑！打开导师讲台以从 3 项宪章中选择 1 项。</TM_AAc_CharterReadyMsg>
+  <TM_AAc_CharterWindowTitle>选择学院宪章</TM_AAc_CharterWindowTitle>
+  <TM_AAc_CharterWindowSubtitle>选择一项宪章塑造你的学院，其余两项将被放弃。</TM_AAc_CharterWindowSubtitle>
+  <TM_AAc_CharterPickBtn>采纳宪章</TM_AAc_CharterPickBtn>
+  <TM_AAc_CharterPickedMsg>已采纳学院宪章：{0}。</TM_AAc_CharterPickedMsg>
+  <TM_AAc_Charter_Duelist>决斗课程</TM_AAc_Charter_Duelist>
+  <TM_AAc_Charter_DuelistDesc>学徒毕业额外获得 +3 点学院学识，并强化凯旋增益。</TM_AAc_Charter_DuelistDesc>
+  <TM_AAc_Charter_Vanguard>先锋教条</TM_AAc_Charter_Vanguard>
+  <TM_AAc_Charter_VanguardDesc>在实践考核中为法师与武者培养前线纪律。</TM_AAc_Charter_VanguardDesc>
+  <TM_AAc_Charter_Counter>反制演练</TM_AAc_Charter_Counter>
+  <TM_AAc_Charter_CounterDesc>在以太沉默事件中沉默敌人可获得 +1 点学院学识。</TM_AAc_Charter_CounterDesc>
+  <TM_AAc_Charter_Archivists>野外档案员</TM_AAc_Charter_Archivists>
+  <TM_AAc_Charter_ArchivistsDesc>更深入地将图鉴与勘探笔记融入学院编年史。</TM_AAc_Charter_ArchivistsDesc>
+  <TM_AAc_Charter_Relics>遗物典狱官</TM_AAc_Charter_Relics>
+  <TM_AAc_Charter_RelicsDesc>无反噬解析遗物可获得 6 点学院学识（原为 4 点）。</TM_AAc_Charter_RelicsDesc>
+  <TM_AAc_Charter_Carto>远征制图师</TM_AAc_Charter_Carto>
+  <TM_AAc_Charter_CartoDesc>学院信标调度总会额外带来贸易罐或原始魔晶石。</TM_AAc_Charter_CartoDesc>
+  <TM_AAc_Charter_Leyline>地脉理论家</TM_AAc_Charter_Leyline>
+  <TM_AAc_Charter_LeylineDesc>图谱升级获得 5 点学识（原为 3 点），讲课额外获得 +20% 智识经验。</TM_AAc_Charter_LeylineDesc>
+  <TM_AAc_Charter_Scriptorium>抄写行会</TM_AAc_Charter_Scriptorium>
+  <TM_AAc_Charter_ScriptoriumDesc>高风险论文反噬率降低 5%，抄录典籍传承评分 +30。</TM_AAc_Charter_ScriptoriumDesc>
+  <TM_AAc_Charter_Elemental>元素秘议</TM_AAc_Charter_Elemental>
+  <TM_AAc_Charter_ElementalDesc>强化 Metamagic 与 Elemental Aether 设施组合时的房间协同。</TM_AAc_Charter_ElementalDesc>
+  <TM_AAc_SymposiumLabel>举办研讨会</TM_AAc_SymposiumLabel>
+  <TM_AAc_SymposiumDesc>释放积累的张力（{0}/100）与近期课程（{1}），为全殖民地带来学习与士气休整。</TM_AAc_SymposiumDesc>
+  <TM_AAc_SymposiumHosted>已为 {0} 名殖民者举办研讨会：+{1} 学识（释放 {2} 张力）。</TM_AAc_SymposiumHosted>
+  <TM_AAc_ThesisSafeLabel>稳健讲座</TM_AAc_ThesisSafeLabel>
+  <TM_AAc_ThesisSafeDesc>稳定无风险草稿（1x 奖励，0% 反噬），需手动结算。</TM_AAc_ThesisSafeDesc>
+  <TM_AAc_ThesisRiskyLabel>冒险论文</TM_AAc_ThesisRiskyLabel>
+  <TM_AAc_ThesisRiskyDesc>速度提升至 3 倍并翻倍增长（1→2→4→8→16）。首次推进有 {0}% 反噬风险。</TM_AAc_ThesisRiskyDesc>
+  <TM_AAc_ThesisBankLabel>结算草稿（+{0}）</TM_AAc_ThesisBankLabel>
+  <TM_AAc_ThesisBankDesc>立即将当前草稿安全锁定为学院学识。</TM_AAc_ThesisBankDesc>
+  <TM_AAc_ThesisPushLabel>推进至 +{0}（{1}% 风险）</TM_AAc_ThesisPushLabel>
+  <TM_AAc_ThesisPushDesc>押上全部未结算草稿以求翻倍。失败将清空草稿（{0}% 反噬风险）。</TM_AAc_ThesisPushDesc>
+  <TM_AAc_ThesisBanked>已结算论文草稿，获得 +{0} 点学院学识！</TM_AAc_ThesisBanked>
+  <TM_AAc_ThesisBacklash>论文反噬！损失了价值 {0} 点学识的未结算草稿。</TM_AAc_ThesisBacklash>
+  <TM_AAc_ThesisInspectIdle>空闲 — 请选择稳健讲座或冒险论文。</TM_AAc_ThesisInspectIdle>
+  <TM_AAc_ThesisInspectFailed>上次草稿在第 {0}/{1} 步崩溃。</TM_AAc_ThesisInspectFailed>
+  <TM_AAc_ThesisInspectActive>模式：{0} • 未结算：{1}（第 {2}/{3} 步） • 下步风险：{4}%</TM_AAc_ThesisInspectActive>
+  <TM_AAc_TrialBusy>此地图上已有另一个试炼圆环正在运行。</TM_AAc_TrialBusy>
+  <TM_AAc_TrialPassed>实践考核通过！最终波次获得 +{0} 点学院学识。</TM_AAc_TrialPassed>
+  <TM_AAc_TrialFailedSoClose>考核停在 {0}%（最佳：{1}%）。可一键立即重试。</TM_AAc_TrialFailedSoClose>
+  <TM_AAc_TrialBraceLabel>格挡！</TM_AAc_TrialBraceLabel>
+  <TM_AAc_TrialCounterLabel>反击！</TM_AAc_TrialCounterLabel>
+  <TM_AAc_TrialBraceDesc>在蓄力时格挡攻击，或在硬直恢复时反击推进波次。</TM_AAc_TrialBraceDesc>
+  <TM_AAc_TrialStopLabel>中止考核</TM_AAc_TrialStopLabel>
+  <TM_AAc_TrialStopDesc>安全结束当前实践考核。</TM_AAc_TrialStopDesc>
+  <TM_AAc_TrialRetryLabel>立即重试</TM_AAc_TrialRetryLabel>
+  <TM_AAc_TrialRetryDesc>立刻重新开始（上次：{0}%，最佳：{1}%）。</TM_AAc_TrialRetryDesc>
+  <TM_AAc_StartTrialOption>开始实践考核（{0}）</TM_AAc_StartTrialOption>
+  <TM_AAc_TrialInspectActive>波次 {0}/{1} • 命中 {2}/{3} • 阶段：{4} • 攻击：{5}</TM_AAc_TrialInspectActive>
+  <TM_AAc_TrialInspectSoClose>差一点！停在 {0}%（最佳：{1}%）。</TM_AAc_TrialInspectSoClose>
+  <TM_AAc_TrialInspectIdle>可开始实践考核（最佳纪录：{0}%）。</TM_AAc_TrialInspectIdle>
+  <TM_AAc_BeaconDispatchLabel>发起交流（{0}）</TM_AAc_BeaconDispatchLabel>
+  <TM_AAc_BeaconDispatchDesc>消耗 {0} 点学院学识，请求一份封印手稿交流补给。</TM_AAc_BeaconDispatchDesc>
+  <TM_AAc_BeaconDispatched>学院信标已召来封印手稿交流补给！</TM_AAc_BeaconDispatched>
+  <TM_AAc_UnsealManuscript>解封：{0}</TM_AAc_UnsealManuscript>
+  <TM_AAc_SealedCommon>{0} 解封了手稿，获得了有用物资与笔记（+2 学识）。</TM_AAc_SealedCommon>
+  <TM_AAc_SealedJackpot>大奖！{0} 在封印手稿中发现了稀有奥术遗物（+6 学识）！</TM_AAc_SealedJackpot>
+  <TM_AAc_MemorialCreated>已为 {0} 凝聚纪念法典（记录进度 {1}%）。</TM_AAc_MemorialCreated>
+  <TM_AAc_MemorialInspect>纪念 {0} • 记录进度：{1}%（阶段 {2}）</TM_AAc_MemorialInspect>
+  <TM_AAc_MemorialStudied>{0} 研读了 {1} 的纪念法典（{2}%），获得了继承的意志！</TM_AAc_MemorialStudied>
+  <TM_AAc_StudyMemorial>研读纪念法典：{0}</TM_AAc_StudyMemorial>
 </LanguageData>

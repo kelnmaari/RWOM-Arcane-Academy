@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <TM_AAc_MentorLectern.label>atril de mentor</TM_AAc_MentorLectern.label>
-  <TM_AAc_MentorLectern.description>Otorga a los colonos cercanos una bonificación de investigación, aprendizaje y experiencia en Intelecto. Se potencia con archivos y Aspectos desconocidos de RWoM: Metamagic.</TM_AAc_MentorLectern.description>
+  <TM_AAc_MentorLectern.label>atril del mentor</TM_AAc_MentorLectern.label>
+  <TM_AAc_MentorLectern.description>Irradia concentración académica a los colonos cercanos (+Investigación, +Aprendizaje y XP intelectual). Gestiona vínculos, Puntos de Academia, cartas y simposios.</TM_AAc_MentorLectern.description>
   <TM_AAc_ArchiveBookcase.label>estantería de archivo</TM_AAc_ArchiveBookcase.label>
-  <TM_AAc_ArchiveBookcase.description>Refuerza el atril de mentor más cercano y embellece la sala de estudio.</TM_AAc_ArchiveBookcase.description>
-  <TM_AAc_HeirloomGrimoire.label>grimorio familiar</TM_AAc_HeirloomGrimoire.label>
-  <TM_AAc_HeirloomGrimoire.description>Reliquia de conocimiento. Al estudiarlo otorga «Perspicacia ancestral» y experiencia en Intelecto.</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_ArchiveBookcase.description>Refuerza atriles cercanos, registra crónicas coloniales y transcribe grimorios heredados o folios maestros.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_ThesisDesk.label>mesa de tesis</TM_AAc_ThesisDesk.label>
+  <TM_AAc_ThesisDesk.description>Mesa experimental para redactar tesis académicas: lección segura sin contragolpe o tesis arriesgada 3x más rápida con guardado manual.</TM_AAc_ThesisDesk.description>
+  <TM_AAc_TrialCircle.label>círculo de pruebas</TM_AAc_TrialCircle.label>
+  <TM_AAc_TrialCircle.description>Círculo de piedra y latón para exámenes prácticos no letales con ataques telegrafiados y reintento instantáneo.</TM_AAc_TrialCircle.description>
+  <TM_AAc_AcademyBeacon.label>faro académico</TM_AAc_AcademyBeacon.label>
+  <TM_AAc_AcademyBeacon.description>Pilón arcano que gasta Puntos de Academia para solicitar Manuscritos Sellados y envíos de intercambio.</TM_AAc_AcademyBeacon.description>
+  <TM_AAc_HeirloomGrimoire.label>grimorio heredado</TM_AAc_HeirloomGrimoire.label>
+  <TM_AAc_HeirloomGrimoire.description>Tomo de sabiduría con registro de linaje. Al estudiarlo otorga Perspicacia Heredada, XP intelectual y bonos de racha.</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_MasterFolio.label>folio maestro</TM_AAc_MasterFolio.label>
+  <TM_AAc_MasterFolio.description>Gran tomo dorado de linaje transcrito desde un archivo completo. Otorga triunfo académico, perspicacia y gran cantidad de XP.</TM_AAc_MasterFolio.description>
+  <TM_AAc_MemorialCodex.label>códice memorial</TM_AAc_MemorialCodex.label>
+  <TM_AAc_MemorialCodex.description>Tomo conmemorativo creado al caer un colono dotado. Acelera el aprendizaje de los estudiantes hasta alcanzar el nivel perdido.</TM_AAc_MemorialCodex.description>
+  <TM_AAc_SealedManuscript.label>manuscrito sellado</TM_AAc_SealedManuscript.label>
+  <TM_AAc_SealedManuscript.description>Pergamino lacrado con suministros útiles y una rara probabilidad garantizada de descubrir una reliquia antigua.</TM_AAc_SealedManuscript.description>
 </LanguageData>

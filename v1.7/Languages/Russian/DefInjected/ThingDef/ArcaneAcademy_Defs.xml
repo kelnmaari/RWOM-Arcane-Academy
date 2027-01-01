@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_AAc_MentorLectern.label>кафедра наставника</TM_AAc_MentorLectern.label>
-  <TM_AAc_MentorLectern.description>Раздаёт ближайшим колонистам бонус к исследованиям, обучению и опыт в Интеллекте. Усиливается архивами и Неизвестными аспектами из RWoM: Metamagic.</TM_AAc_MentorLectern.description>
+  <TM_AAc_MentorLectern.description>Раздаёт ближайшим колонистам бонус к исследованиям, обучению и опыт в Интеллекте. Усиливается архивами, реликвиями, бестиарием и Неизвестными аспектами из RWoM: Metamagic. Управляет договорами наставничества, Аккредитацией, хартиями и симпозиумами.</TM_AAc_MentorLectern.description>
   <TM_AAc_ArchiveBookcase.label>книжный шкаф-архив</TM_AAc_ArchiveBookcase.label>
-  <TM_AAc_ArchiveBookcase.description>Усиливает ближайшую кафедру наставника и украшает учебный зал.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_ArchiveBookcase.description>Усиливает ближайшую кафедру наставника, записывает события хроники и создаёт фамильные гримуары или магистерские фолианты.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_ThesisDesk.label>стол диссертаций</TM_AAc_ThesisDesk.label>
+  <TM_AAc_ThesisDesk.description>Экспериментальный стол для подготовки академических трудов. Выберите безопасную лекцию (стабильно, без отката) или рискованную диссертацию (в 3 раза быстрее с ручной фиксацией до срыва).</TM_AAc_ThesisDesk.description>
+  <TM_AAc_TrialCircle.label>круг испытаний</TM_AAc_TrialCircle.label>
+  <TM_AAc_TrialCircle.description>Каменный круг с латунными рунами для несмертельных практических экзаменов. Читаемые атаки позволяют блокировать и контратаковать ради очков Аккредитации и мгновенного повтора.</TM_AAc_TrialCircle.description>
+  <TM_AAc_AcademyBeacon.label>маяк Академии</TM_AAc_AcademyBeacon.label>
+  <TM_AAc_AcademyBeacon.description>Резонансный пилон, тратящий очки Аккредитации на вызов запечатанных манускриптов и обменных поставок. Получает бонусы от RWoM: Aether Trade и Voyages.</TM_AAc_AcademyBeacon.description>
   <TM_AAc_HeirloomGrimoire.label>фамильный гримуар</TM_AAc_HeirloomGrimoire.label>
-  <TM_AAc_HeirloomGrimoire.description>Реликвия знаний. При изучении даёт «Наследное озарение» и опыт в Интеллекте.</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_HeirloomGrimoire.description>Реликвия знаний с записью династии. При изучении даёт «Наследное озарение», опыт и комбо-бонусы поколений.</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_MasterFolio.label>магистерский фолиант</TM_AAc_MasterFolio.label>
+  <TM_AAc_MasterFolio.description>Величественный позолоченный том династии, переписанный из полного Архива. Даёт «Наследное озарение», прилив триумфа, много опыта и сильные бонусы поколений.</TM_AAc_MasterFolio.description>
+  <TM_AAc_MemorialCodex.label>мемориальный кодекс</TM_AAc_MemorialCodex.label>
+  <TM_AAc_MemorialCodex.description>Торжественный том памяти погибшего одарённого колониста. Сохраняет честный прогресс и ускоряет обучение нового ученика, пока тот не догонит потерянную высоту.</TM_AAc_MemorialCodex.description>
+  <TM_AAc_SealedManuscript.label>запечатанный манускрипт</TM_AAc_SealedManuscript.label>
+  <TM_AAc_SealedManuscript.description>Свиток с сургучной печатью. Всегда содержит полезные припасы и заметки, с редким шансом (и гарантией) на древний джекпот или неизвестный аспект.</TM_AAc_SealedManuscript.description>
 </LanguageData>

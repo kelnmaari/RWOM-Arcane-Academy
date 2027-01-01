@@ -3,12 +3,107 @@
   <TM_AAc_LecternInspect>Linked archives: {0}/2 • Metamagic aspect synergy: {1}</TM_AAc_LecternInspect>
   <TM_AAc_ArchiveInspect>Supports nearby Mentor's Lecterns (+learning &amp; research aura).</TM_AAc_ArchiveInspect>
   <TM_AAc_StudyGrimoire>Study {0}</TM_AAc_StudyGrimoire>
-  <TM_AAc_GrimoireStudied>{0} studied the Heirloom Grimoire and gained Heirloom Insight!</TM_AAc_GrimoireStudied>
+  <TM_AAc_GrimoireStudied>{0} studied the heirloom tome and gained Heirloom Insight!</TM_AAc_GrimoireStudied>
   <TM_AAc_InitiateApprentice>Initiate {0} into {1} (Foundation)</TM_AAc_InitiateApprentice>
   <TM_AAc_InitiatedMessage>{0} initiated {1} into {2} (Foundation)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_FormBondOption>Form mentor-apprentice bond with {0} ({1})</TM_AAc_FormBondOption>
+  <TM_AAc_BondFormedMessage>{0} began mentoring {1} in {2}!</TM_AAc_BondFormedMessage>
+  <TM_AAc_BondExamReady>{0} completed practice and is ready for the graduation exam!</TM_AAc_BondExamReady>
   <TM_AAc_LecternSynergies>Relic aura synergy: {0} • Bestiary stand synergy: {1}</TM_AAc_LecternSynergies>
   <TM_AAc_ArchiveProgress>Chronicle entries: {0}/{1}</TM_AAc_ArchiveProgress>
   <TM_AAc_TranscribeLabel>Transcribe heirloom</TM_AAc_TranscribeLabel>
   <TM_AAc_TranscribeDesc>Bind accumulated colony class breakthroughs, Atlas upgrades, and relic discoveries into an Heirloom Grimoire.</TM_AAc_TranscribeDesc>
   <TM_AAc_ArchiveTranscribed>Archive completed an Heirloom Grimoire!</TM_AAc_ArchiveTranscribed>
+  <TM_AAc_TranscribeMasterLabel>Transcribe master folio</TM_AAc_TranscribeMasterLabel>
+  <TM_AAc_TranscribeMasterDesc>Spend {0} Academy Insights and chronicle entries to bind a grand Master Folio with lineage bonuses.</TM_AAc_TranscribeMasterDesc>
+  <TM_AAc_MasterFolioTranscribed>Archive completed a Master Folio!</TM_AAc_MasterFolioTranscribed>
+  <TM_AAc_LineageInspect>Author: {0} • Gen {1} • Record {2} • Streak x{3}</TM_AAc_LineageInspect>
+  <TM_AAc_LineageRecordBeat>{0} set a new lineage record (Gen {1}, score {2})!</TM_AAc_LineageRecordBeat>
+  <TM_AAc_RoomRoleLine>Room role: {0}</TM_AAc_RoomRoleLine>
+  <TM_AAc_ShortcutActive>Campus synergy conduit active (-15% thesis time, bonus aura)</TM_AAc_ShortcutActive>
+  <TM_AAc_Role_None>Unassigned</TM_AAc_Role_None>
+  <TM_AAc_Role_StudyHall>Study Hall</TM_AAc_Role_StudyHall>
+  <TM_AAc_Role_Scriptorium>Scriptorium</TM_AAc_Role_Scriptorium>
+  <TM_AAc_Role_Gallery>Specimen Gallery</TM_AAc_Role_Gallery>
+  <TM_AAc_Role_ElementalLab>Elemental Lab</TM_AAc_Role_ElementalLab>
+  <TM_AAc_InsightsLine>Academy Insights: {0} • Tension: {1}/100</TM_AAc_InsightsLine>
+  <TM_AAc_NeedInsights>Requires {0} Academy Insights.</TM_AAc_NeedInsights>
+  <TM_AAc_CooldownHours>On cooldown ({0} h left).</TM_AAc_CooldownHours>
+  <TM_AAc_OpenLedgerLabel>Academy ledger</TM_AAc_OpenLedgerLabel>
+  <TM_AAc_OpenLedgerDesc>Inspect Academy Insights, mentor-apprentice bonds, charters, lineage records, and spending choices.</TM_AAc_OpenLedgerDesc>
+  <TM_AAc_LedgerTitle>Arcane Academy Ledger</TM_AAc_LedgerTitle>
+  <TM_AAc_LedgerSummary>Insights: {0} (total earned: {1}) • Tension: {2}/100 • Lineage streak: x{3}</TM_AAc_LedgerSummary>
+  <TM_AAc_SpendSchoolBtn>Invest in Archive ({0})</TM_AAc_SpendSchoolBtn>
+  <TM_AAc_SpendSchoolDone>Invested Insights into the Archive (+2 chronicle entries).</TM_AAc_SpendSchoolDone>
+  <TM_AAc_SpendExternalBtn>Order Sealed Manuscript ({0})</TM_AAc_SpendExternalBtn>
+  <TM_AAc_SpendExternalDone>Ordered a Sealed Manuscript via Academy dispatch.</TM_AAc_SpendExternalDone>
+  <TM_AAc_RequireBondRiteToggle>Require 3 Insights for mentor initiation rite (harder)</TM_AAc_RequireBondRiteToggle>
+  <TM_AAc_SectionCharters>Active Faculty Charters</TM_AAc_SectionCharters>
+  <TM_AAc_SectionBonds>Mentor-Apprentice Bonds</TM_AAc_SectionBonds>
+  <TM_AAc_SectionLineage>Lineage Records</TM_AAc_SectionLineage>
+  <TM_AAc_PickCharterLabel>Pick charter (1 of 3)</TM_AAc_PickCharterLabel>
+  <TM_AAc_PickCharterDesc>A Faculty Charter milestone is ready. Pause and pick one of three specialization charters.</TM_AAc_PickCharterDesc>
+  <TM_AAc_CharterReadyMsg>Arcane Academy reached a milestone! Open the Mentor's Lectern to pick 1 of 3 Faculty Charters.</TM_AAc_CharterReadyMsg>
+  <TM_AAc_CharterWindowTitle>Choose a Faculty Charter</TM_AAc_CharterWindowTitle>
+  <TM_AAc_CharterWindowSubtitle>Pick one charter to shape your Academy. The other two will vanish.</TM_AAc_CharterWindowSubtitle>
+  <TM_AAc_CharterPickBtn>Adopt Charter</TM_AAc_CharterPickBtn>
+  <TM_AAc_CharterPickedMsg>Adopted Faculty Charter: {0}.</TM_AAc_CharterPickedMsg>
+  <TM_AAc_Charter_Duelist>Duelist Curriculum</TM_AAc_Charter_Duelist>
+  <TM_AAc_Charter_DuelistDesc>Apprentice graduations grant +3 bonus Academy Insights and stronger triumph surges.</TM_AAc_Charter_DuelistDesc>
+  <TM_AAc_Charter_Vanguard>Vanguard Doctrine</TM_AAc_Charter_Vanguard>
+  <TM_AAc_Charter_VanguardDesc>Practical trials prepare mages and martial adepts for front-line discipline.</TM_AAc_Charter_VanguardDesc>
+  <TM_AAc_Charter_Counter>Counterspell Drills</TM_AAc_Charter_Counter>
+  <TM_AAc_Charter_CounterDesc>Silencing enemies in Aether Silence events yields +1 Academy Insight.</TM_AAc_Charter_CounterDesc>
+  <TM_AAc_Charter_Archivists>Field Archivists</TM_AAc_Charter_Archivists>
+  <TM_AAc_Charter_ArchivistsDesc>Integrates Bestiary and exploration notes deeper into Academy chronicles.</TM_AAc_Charter_ArchivistsDesc>
+  <TM_AAc_Charter_Relics>Relic Stewards</TM_AAc_Charter_Relics>
+  <TM_AAc_Charter_RelicsDesc>Resolving relics without backlash grants 6 Academy Insights instead of 4.</TM_AAc_Charter_RelicsDesc>
+  <TM_AAc_Charter_Carto>Expedition Cartographers</TM_AAc_Charter_Carto>
+  <TM_AAc_Charter_CartoDesc>Academy Beacon dispatches always include bonus trade canisters or Raw Magicyte.</TM_AAc_Charter_CartoDesc>
+  <TM_AAc_Charter_Leyline>Leyline Theorists</TM_AAc_Charter_Leyline>
+  <TM_AAc_Charter_LeylineDesc>Atlas upgrades yield 5 Insights instead of 3, and lectures grant +20% Intellectual XP.</TM_AAc_Charter_LeylineDesc>
+  <TM_AAc_Charter_Scriptorium>Scriptorium Guild</TM_AAc_Charter_Scriptorium>
+  <TM_AAc_Charter_ScriptoriumDesc>Reduces risky thesis backlash chance by 5% and adds +30 lineage score to transcribed tomes.</TM_AAc_Charter_ScriptoriumDesc>
+  <TM_AAc_Charter_Elemental>Elemental Conclave</TM_AAc_Charter_Elemental>
+  <TM_AAc_Charter_ElementalDesc>Expands synergy bonuses when pairing Metamagic and Elemental Aether stations.</TM_AAc_Charter_ElementalDesc>
+  <TM_AAc_SymposiumLabel>Host symposium</TM_AAc_SymposiumLabel>
+  <TM_AAc_SymposiumDesc>Release accumulated tension ({0}/100) and recent lectures ({1}) into a colony-wide learning and morale respite.</TM_AAc_SymposiumDesc>
+  <TM_AAc_SymposiumHosted>Arcane Symposium hosted for {0} colonists: +{1} Insights (released {2} tension).</TM_AAc_SymposiumHosted>
+  <TM_AAc_ThesisSafeLabel>Safe lecture</TM_AAc_ThesisSafeLabel>
+  <TM_AAc_ThesisSafeDesc>Steady, low-risk draft (1x reward, 0% backlash). Never auto-banks.</TM_AAc_ThesisSafeDesc>
+  <TM_AAc_ThesisRiskyLabel>Risky thesis</TM_AAc_ThesisRiskyLabel>
+  <TM_AAc_ThesisRiskyDesc>3x faster doubling draft (1→2→4→8→16). First push carries {0}% backlash chance.</TM_AAc_ThesisRiskyDesc>
+  <TM_AAc_ThesisBankLabel>Bank draft (+{0})</TM_AAc_ThesisBankLabel>
+  <TM_AAc_ThesisBankDesc>Safely lock in the current draft as Academy Insights right now.</TM_AAc_ThesisBankDesc>
+  <TM_AAc_ThesisPushLabel>Push to +{0} ({1}% risk)</TM_AAc_ThesisPushLabel>
+  <TM_AAc_ThesisPushDesc>Bet the entire unbanked draft to double it. Failure wipes the draft ({0}% backlash risk).</TM_AAc_ThesisPushDesc>
+  <TM_AAc_ThesisBanked>Banked thesis draft for +{0} Academy Insights!</TM_AAc_ThesisBanked>
+  <TM_AAc_ThesisBacklash>Thesis backlash! Lost unbanked draft worth {0} Insights.</TM_AAc_ThesisBacklash>
+  <TM_AAc_ThesisInspectIdle>Idle — choose Safe Lecture or Risky Thesis.</TM_AAc_ThesisInspectIdle>
+  <TM_AAc_ThesisInspectFailed>Last draft collapsed at step {0}/{1}.</TM_AAc_ThesisInspectFailed>
+  <TM_AAc_ThesisInspectActive>Mode: {0} • Unbanked: {1} (step {2}/{3}) • Next risk: {4}%</TM_AAc_ThesisInspectActive>
+  <TM_AAc_TrialBusy>Another trial circle is already active on this map.</TM_AAc_TrialBusy>
+  <TM_AAc_TrialPassed>Practical trial passed! Earned +{0} Academy Insights on the final wave.</TM_AAc_TrialPassed>
+  <TM_AAc_TrialFailedSoClose>Trial stopped at {0}% progress (best: {1}%). Retry anytime with one click.</TM_AAc_TrialFailedSoClose>
+  <TM_AAc_TrialBraceLabel>Brace!</TM_AAc_TrialBraceLabel>
+  <TM_AAc_TrialCounterLabel>Counter!</TM_AAc_TrialCounterLabel>
+  <TM_AAc_TrialBraceDesc>Brace during WindUp to block the strike, or Counter during Recover to advance the wave.</TM_AAc_TrialBraceDesc>
+  <TM_AAc_TrialStopLabel>Stop trial</TM_AAc_TrialStopLabel>
+  <TM_AAc_TrialStopDesc>End the current practical exam safely.</TM_AAc_TrialStopDesc>
+  <TM_AAc_TrialRetryLabel>Instant retry</TM_AAc_TrialRetryLabel>
+  <TM_AAc_TrialRetryDesc>Restart immediately (last: {0}%, best: {1}%).</TM_AAc_TrialRetryDesc>
+  <TM_AAc_StartTrialOption>Start practical trial ({0})</TM_AAc_StartTrialOption>
+  <TM_AAc_TrialInspectActive>Wave {0}/{1} • Hits {2}/{3} • Phase: {4} • Attack: {5}</TM_AAc_TrialInspectActive>
+  <TM_AAc_TrialInspectSoClose>So close! Stopped at {0}% (best: {1}%).</TM_AAc_TrialInspectSoClose>
+  <TM_AAc_TrialInspectIdle>Ready for practical exams (best record: {0}%).</TM_AAc_TrialInspectIdle>
+  <TM_AAc_BeaconDispatchLabel>Dispatch exchange ({0})</TM_AAc_BeaconDispatchLabel>
+  <TM_AAc_BeaconDispatchDesc>Spend {0} Academy Insights to summon a Sealed Manuscript exchange shipment.</TM_AAc_BeaconDispatchDesc>
+  <TM_AAc_BeaconDispatched>Academy Beacon summoned a Sealed Manuscript exchange!</TM_AAc_BeaconDispatched>
+  <TM_AAc_UnsealManuscript>Unseal {0}</TM_AAc_UnsealManuscript>
+  <TM_AAc_SealedCommon>{0} unsealed a manuscript and recovered useful supplies and notes (+2 Insights).</TM_AAc_SealedCommon>
+  <TM_AAc_SealedJackpot>Jackpot! {0} uncovered a rare arcane relic inside the Sealed Manuscript (+6 Insights)!</TM_AAc_SealedJackpot>
+  <TM_AAc_MemorialCreated>Memorial Codex preserved for {0} ({1}% progress recorded).</TM_AAc_MemorialCreated>
+  <TM_AAc_MemorialInspect>In memory of {0} • Recorded progress: {1}% (stage {2})</TM_AAc_MemorialInspect>
+  <TM_AAc_MemorialStudied>{0} studied {1}'s Memorial Codex ({2}% recorded progress) and gained inherited resolve!</TM_AAc_MemorialStudied>
+  <TM_AAc_StudyMemorial>Study memorial: {0}</TM_AAc_StudyMemorial>
 </LanguageData>

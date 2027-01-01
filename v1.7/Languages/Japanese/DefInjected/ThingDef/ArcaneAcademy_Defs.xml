@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <TM_AAc_MentorLectern.label>導師の演台</TM_AAc_MentorLectern.label>
-  <TM_AAc_MentorLectern.description>周囲の入植者に研究速度・学習速度のボーナスと知力経験値をもたらします。書庫本棚およびRWoM: Metamagicの「未知のアスペクト」によって強化されます。</TM_AAc_MentorLectern.description>
-  <TM_AAc_ArchiveBookcase.label>書庫の本棚</TM_AAc_ArchiveBookcase.label>
-  <TM_AAc_ArchiveBookcase.description>周囲の「導師の演台」を強化し、書斎を彩ります。</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_MentorLectern.label>師の演台</TM_AAc_MentorLectern.label>
+  <TM_AAc_MentorLectern.description>周囲の入植者に学術集中オーラ（研究速度・学習効率・知力XP）を授け、師弟関係、学院知見、憲章、シンポジウムを管理する。</TM_AAc_MentorLectern.description>
+  <TM_AAc_ArchiveBookcase.label>アーカイブ本棚</TM_AAc_ArchiveBookcase.label>
+  <TM_AAc_ArchiveBookcase.description>近くの師の演台を強化し、年代記を記録して伝承の魔導書や達人の大書を写本する。</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_ThesisDesk.label>論文机</TM_AAc_ThesisDesk.label>
+  <TM_AAc_ThesisDesk.description>学院論文を起草する実験机。安全な講義（反動0%）か、3倍速で倍増する危険な論文（手動確定）を選べる。</TM_AAc_ThesisDesk.description>
+  <TM_AAc_TrialCircle.label>試練の円陣</TM_AAc_TrialCircle.label>
+  <TM_AAc_TrialCircle.description>非致死の実技試験に使う石と真鍮の円陣。予兆付き攻撃とワンクリック即時リトライに対応。</TM_AAc_TrialCircle.description>
+  <TM_AAc_AcademyBeacon.label>学院ビーコン</TM_AAc_AcademyBeacon.label>
+  <TM_AAc_AcademyBeacon.description>学院知見を消費して封印手稿と交流便を呼ぶ共鳴塔。Aether Trade や Voyages と連携する。</TM_AAc_AcademyBeacon.description>
   <TM_AAc_HeirloomGrimoire.label>伝承の魔導書</TM_AAc_HeirloomGrimoire.label>
-  <TM_AAc_HeirloomGrimoire.description>知識の遺物。研究すると「伝承の閃き」と知力経験値を得られます。</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_HeirloomGrimoire.description>系譜記録を刻んだ藍玉の魔導書。読むと「継承の洞察」、知力XP、世代連続ボーナスを得る。</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_MasterFolio.label>達人の大書</TM_AAc_MasterFolio.label>
+  <TM_AAc_MasterFolio.description>完全なアーカイブから写本された豪華な系譜大書。継承の洞察、学院の凱歌、大量のXPを与える。</TM_AAc_MasterFolio.description>
+  <TM_AAc_MemorialCodex.label>追悼法典</TM_AAc_MemorialCodex.label>
+  <TM_AAc_MemorialCodex.description>才能ある入植者が倒れた際に残る追悼書。真の進行度を刻み、後継者の追い上げを加速する。</TM_AAc_MemorialCodex.description>
+  <TM_AAc_SealedManuscript.label>封印手稿</TM_AAc_SealedManuscript.label>
+  <TM_AAc_SealedManuscript.description>封蝋で閉じられた秘術の巻物。必ず有用な物資が入り、低確率（天井あり）で希少遺物が出る。</TM_AAc_SealedManuscript.description>
 </LanguageData>

@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_AAc_MentorLectern.label>кафедра наставника</TM_AAc_MentorLectern.label>
-  <TM_AAc_MentorLectern.description>Надає найближчим колоністам бонус до досліджень, навчання та досвіду в Інтелекті. Підсилюється архівами та Невідомими аспектами з RWoM: Metamagic.</TM_AAc_MentorLectern.description>
+  <TM_AAc_MentorLectern.description>Роздає найближчим колоністам бонус до досліджень, навчання і досвід Інтелекту. Підсилюється архівами, реліквіями, бестіарієм і Невідомими аспектами з RWoM: Metamagic.</TM_AAc_MentorLectern.description>
   <TM_AAc_ArchiveBookcase.label>книжкова шафа-архів</TM_AAc_ArchiveBookcase.label>
-  <TM_AAc_ArchiveBookcase.description>Підсилює найближчу кафедру наставника та прикрашає навчальну залу.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_ArchiveBookcase.description>Підсилює найближчу кафедру наставника, записує хроніку колонії та створює родинні гримуари або магістерські фоліанти.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_ThesisDesk.label>стіл дисертацій</TM_AAc_ThesisDesk.label>
+  <TM_AAc_ThesisDesk.description>Експериментальний стіл для підготовки академічних праць: безпечна лекція (без відкату) або ризикована дисертація (в 3 рази швидше, фіксується вручну).</TM_AAc_ThesisDesk.description>
+  <TM_AAc_TrialCircle.label>коло випробувань</TM_AAc_TrialCircle.label>
+  <TM_AAc_TrialCircle.description>Кам'яне коло з латунними рунами для несмертельних практичних іспитів із читаними атаками та миттєвим повтором.</TM_AAc_TrialCircle.description>
+  <TM_AAc_AcademyBeacon.label>маяк Академії</TM_AAc_AcademyBeacon.label>
+  <TM_AAc_AcademyBeacon.description>Резонансний пілон, що витрачає очки Акредитації на виклик запечатаних манускриптів та обмінних поставок.</TM_AAc_AcademyBeacon.description>
   <TM_AAc_HeirloomGrimoire.label>родинний гримуар</TM_AAc_HeirloomGrimoire.label>
-  <TM_AAc_HeirloomGrimoire.description>Реліквія знань. Під час вивчення дає «Родинне осяяння» та досвід в Інтелекті.</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_HeirloomGrimoire.description>Реліквія знань із записом династії. Під час вивчення дає «Спадкове осяяння», досвід і бонуси поколінь.</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_MasterFolio.label>магістерський фоліант</TM_AAc_MasterFolio.label>
+  <TM_AAc_MasterFolio.description>Величний позолочений том династії з повного Архіву. Дає «Спадкове осяяння», приплив тріумфу та багато досвіду.</TM_AAc_MasterFolio.description>
+  <TM_AAc_MemorialCodex.label>меморіальний кодекс</TM_AAc_MemorialCodex.label>
+  <TM_AAc_MemorialCodex.description>Урочистий том пам'яті полеглого мага чи бійця. Прискорює навчання учня, поки той не наздожене втрачену висоту.</TM_AAc_MemorialCodex.description>
+  <TM_AAc_SealedManuscript.label>запечатаний манускрипт</TM_AAc_SealedManuscript.label>
+  <TM_AAc_SealedManuscript.description>Сувій із сургучною печаткою. Завжди містить корисні припаси та нотатки, з рідкісним шансом на стародавній джекпот.</TM_AAc_SealedManuscript.description>
 </LanguageData>

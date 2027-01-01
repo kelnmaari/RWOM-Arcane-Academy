@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <TM_AAc_MentorLectern.label>导师讲台</TM_AAc_MentorLectern.label>
-  <TM_AAc_MentorLectern.description>为附近殖民者提供研究加成、学习加成与智识经验。可由档案柜及 RWoM: Metamagic 的未知星相进一步强化。</TM_AAc_MentorLectern.description>
+  <TM_AAc_MentorLectern.description>向附近殖民者散发学术专注光环（提升研究速度、学习效率与智识经验），并管理师徒契约、学院学识、宪章与研讨会。</TM_AAc_MentorLectern.description>
   <TM_AAc_ArchiveBookcase.label>档案书柜</TM_AAc_ArchiveBookcase.label>
-  <TM_AAc_ArchiveBookcase.description>强化附近的导师讲台，并为讲学大厅增添装饰。</TM_AAc_ArchiveBookcase.description>
-  <TM_AAc_HeirloomGrimoire.label>传世魔典</TM_AAc_HeirloomGrimoire.label>
-  <TM_AAc_HeirloomGrimoire.description>蕴含知识的遗物。研读后可获得“传世洞察”与智识经验。</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_ArchiveBookcase.description>强化附近的导师讲台，记录殖民地编年史，并抄录传承魔导书或宗师典籍。</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_ThesisDesk.label>论文工作台</TM_AAc_ThesisDesk.label>
+  <TM_AAc_ThesisDesk.description>用于起草学院论文的实验台：稳健讲座（无反噬）或冒险论文（3倍速翻倍，需手动结算）。</TM_AAc_ThesisDesk.description>
+  <TM_AAc_TrialCircle.label>试炼圆环</TM_AAc_TrialCircle.label>
+  <TM_AAc_TrialCircle.description>刻有黄铜符文的石制圆环，用于非致命实践考核，带有清晰予兆与一键立即重试。</TM_AAc_TrialCircle.description>
+  <TM_AAc_AcademyBeacon.label>学院信标</TM_AAc_AcademyBeacon.label>
+  <TM_AAc_AcademyBeacon.description>消耗学院学识召唤封印手稿与交流补给的奥术信标塔，并与 RWoM: Aether Trade 和 Voyages 协同。</TM_AAc_AcademyBeacon.description>
+  <TM_AAc_HeirloomGrimoire.label>传承魔导书</TM_AAc_HeirloomGrimoire.label>
+  <TM_AAc_HeirloomGrimoire.description>记载殖民地传承的蓝宝石魔法书。研读后获得“传承洞见”、智识经验与世代连胜加成。</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_MasterFolio.label>宗师典籍</TM_AAc_MasterFolio.label>
+  <TM_AAc_MasterFolio.description>由完整档案馆抄录的镀金传承巨著。提供“传承洞见”、学院凯旋增益与大量经验。</TM_AAc_MasterFolio.description>
+  <TM_AAc_MemorialCodex.label>纪念法典</TM_AAc_MemorialCodex.label>
+  <TM_AAc_MemorialCodex.description>天赋殖民者阵亡时凝聚的纪念典籍，记录真实进度并帮助后辈快速追赶。</TM_AAc_MemorialCodex.description>
+  <TM_AAc_SealedManuscript.label>封印手稿</TM_AAc_SealedManuscript.label>
+  <TM_AAc_SealedManuscript.description>火漆封印的奥术卷轴，必定包含有用物资与笔记，并有稀有概率（含保底）开出古老遗物。</TM_AAc_SealedManuscript.description>
 </LanguageData>

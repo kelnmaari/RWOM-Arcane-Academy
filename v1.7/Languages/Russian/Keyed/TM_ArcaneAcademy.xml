@@ -3,12 +3,107 @@
   <TM_AAc_LecternInspect>Архивов рядом: {0}/2 • Синергия с Metamagic: {1}</TM_AAc_LecternInspect>
   <TM_AAc_ArchiveInspect>Усиливает ближайшую кафедру наставника (бонус обучения и исследований).</TM_AAc_ArchiveInspect>
   <TM_AAc_StudyGrimoire>Изучить: {0}</TM_AAc_StudyGrimoire>
-  <TM_AAc_GrimoireStudied>{0} изучает фамильный гримуар и получает «Наследное озарение»!</TM_AAc_GrimoireStudied>
+  <TM_AAc_GrimoireStudied>{0} изучает фамильный том и получает «Наследное озарение»!</TM_AAc_GrimoireStudied>
   <TM_AAc_InitiateApprentice>Посвятить {0} в «{1}» (Основы)</TM_AAc_InitiateApprentice>
   <TM_AAc_InitiatedMessage>{0} посвятил(а) {1} в «{2}» (Основы)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_FormBondOption>Заключить договор наставничества с {0} ({1})</TM_AAc_FormBondOption>
+  <TM_AAc_BondFormedMessage>{0} начинает обучать {1} дисциплине «{2}»!</TM_AAc_BondFormedMessage>
+  <TM_AAc_BondExamReady>{0} завершает практику и готов(а) к выпускному экзамену!</TM_AAc_BondExamReady>
   <TM_AAc_LecternSynergies>Синергия с реликвией: {0} • Синергия со стендом бестиария: {1}</TM_AAc_LecternSynergies>
   <TM_AAc_ArchiveProgress>Записи хроники: {0}/{1}</TM_AAc_ArchiveProgress>
   <TM_AAc_TranscribeLabel>Переписать фамильный гримуар</TM_AAc_TranscribeLabel>
   <TM_AAc_TranscribeDesc>Собрать накопленные прорывы классов, узлы Атласа и находки реликвий в фамильный гримуар.</TM_AAc_TranscribeDesc>
   <TM_AAc_ArchiveTranscribed>Архив завершил создание фамильного гримуара!</TM_AAc_ArchiveTranscribed>
+  <TM_AAc_TranscribeMasterLabel>Переписать магистерский фолиант</TM_AAc_TranscribeMasterLabel>
+  <TM_AAc_TranscribeMasterDesc>Потратить {0} очков Аккредитации и записи хроники на великий магистерский фолиант с бонусами династии.</TM_AAc_TranscribeMasterDesc>
+  <TM_AAc_MasterFolioTranscribed>Архив завершил создание магистерского фолианта!</TM_AAc_MasterFolioTranscribed>
+  <TM_AAc_LineageInspect>Автор: {0} • Покол. {1} • Рекорд {2} • Серия x{3}</TM_AAc_LineageInspect>
+  <TM_AAc_LineageRecordBeat>{0} устанавливает новый рекорд династии (покол. {1}, счёт {2})!</TM_AAc_LineageRecordBeat>
+  <TM_AAc_RoomRoleLine>Роль комнаты: {0}</TM_AAc_RoomRoleLine>
+  <TM_AAc_ShortcutActive>Скрытая связка кампуса активна (-15% время диссертаций, бонус ауры)</TM_AAc_ShortcutActive>
+  <TM_AAc_Role_None>Не назначена</TM_AAc_Role_None>
+  <TM_AAc_Role_StudyHall>Аудитория</TM_AAc_Role_StudyHall>
+  <TM_AAc_Role_Scriptorium>Скрипторий</TM_AAc_Role_Scriptorium>
+  <TM_AAc_Role_Gallery>Галерея диковинок</TM_AAc_Role_Gallery>
+  <TM_AAc_Role_ElementalLab>Элементальная лаборатория</TM_AAc_Role_ElementalLab>
+  <TM_AAc_InsightsLine>Аккредитация: {0} • Напряжение: {1}/100</TM_AAc_InsightsLine>
+  <TM_AAc_NeedInsights>Требуется {0} очков Аккредитации.</TM_AAc_NeedInsights>
+  <TM_AAc_CooldownHours>Перезарядка (осталось {0} ч).</TM_AAc_CooldownHours>
+  <TM_AAc_OpenLedgerLabel>Книга Академии</TM_AAc_OpenLedgerLabel>
+  <TM_AAc_OpenLedgerDesc>Просмотр очков Аккредитации, договоров наставников, хартий, рекордов династий и трат.</TM_AAc_OpenLedgerDesc>
+  <TM_AAc_LedgerTitle>Книга Арканной Академии</TM_AAc_LedgerTitle>
+  <TM_AAc_LedgerSummary>Аккредитация: {0} (всего: {1}) • Напряжение: {2}/100 • Серия династии: x{3}</TM_AAc_LedgerSummary>
+  <TM_AAc_SpendSchoolBtn>Вложить в Архив ({0})</TM_AAc_SpendSchoolBtn>
+  <TM_AAc_SpendSchoolDone>Очки вложены в Архив (+2 записи хроники).</TM_AAc_SpendSchoolDone>
+  <TM_AAc_SpendExternalBtn>Заказать запечатанный свиток ({0})</TM_AAc_SpendExternalBtn>
+  <TM_AAc_SpendExternalDone>Заказан запечатанный манускрипт через обмен Академии.</TM_AAc_SpendExternalDone>
+  <TM_AAc_RequireBondRiteToggle>Требовать 3 очка Аккредитации для обряда посвящения (сложнее)</TM_AAc_RequireBondRiteToggle>
+  <TM_AAc_SectionCharters>Активные хартии факультета</TM_AAc_SectionCharters>
+  <TM_AAc_SectionBonds>Договоры наставников и учеников</TM_AAc_SectionBonds>
+  <TM_AAc_SectionLineage>Рекорды династий</TM_AAc_SectionLineage>
+  <TM_AAc_PickCharterLabel>Выбрать хартию (1 из 3)</TM_AAc_PickCharterLabel>
+  <TM_AAc_PickCharterDesc>Достигнут рубеж факультета! Поставьте игру на паузу и выберите 1 из 3 хартий.</TM_AAc_PickCharterDesc>
+  <TM_AAc_CharterReadyMsg>Академия достигла нового рубежа! Откройте кафедру наставника, чтобы выбрать 1 из 3 хартий.</TM_AAc_CharterReadyMsg>
+  <TM_AAc_CharterWindowTitle>Выбор хартии факультета</TM_AAc_CharterWindowTitle>
+  <TM_AAc_CharterWindowSubtitle>Выберите одну хартию для Академии. Остальные две будут утрачены.</TM_AAc_CharterWindowSubtitle>
+  <TM_AAc_CharterPickBtn>Принять хартию</TM_AAc_CharterPickBtn>
+  <TM_AAc_CharterPickedMsg>Принята хартия факультета: {0}.</TM_AAc_CharterPickedMsg>
+  <TM_AAc_Charter_Duelist>Учебник дуэлянта</TM_AAc_Charter_Duelist>
+  <TM_AAc_Charter_DuelistDesc>Выпуск ученика даёт +3 очка Аккредитации и усиливает прилив триумфа.</TM_AAc_Charter_DuelistDesc>
+  <TM_AAc_Charter_Vanguard>Доктрина авангарда</TM_AAc_Charter_Vanguard>
+  <TM_AAc_Charter_VanguardDesc>Готовит магов и бойцов к дисциплине передовой в практических испытаниях.</TM_AAc_Charter_VanguardDesc>
+  <TM_AAc_Charter_Counter>Тренировка контрзаклинаний</TM_AAc_Charter_Counter>
+  <TM_AAc_Charter_CounterDesc>Подавление врагов в событиях Тишины Эфира приносит +1 очко Аккредитации.</TM_AAc_Charter_CounterDesc>
+  <TM_AAc_Charter_Archivists>Полевые архивисты</TM_AAc_Charter_Archivists>
+  <TM_AAc_Charter_ArchivistsDesc>Теснее связывает бестиарий и экспедиционные заметки с хроникой Академии.</TM_AAc_Charter_ArchivistsDesc>
+  <TM_AAc_Charter_Relics>Хранители реликвий</TM_AAc_Charter_Relics>
+  <TM_AAc_Charter_RelicsDesc>Раскрытие реликвий без отката даёт 6 очков Аккредитации вместо 4.</TM_AAc_Charter_RelicsDesc>
+  <TM_AAc_Charter_Carto>Картографы экспедиций</TM_AAc_Charter_Carto>
+  <TM_AAc_Charter_CartoDesc>Отправка через Маяк Академии всегда приносит доп. канистры или сырой магицит.</TM_AAc_Charter_CartoDesc>
+  <TM_AAc_Charter_Leyline>Теоретики лей-линий</TM_AAc_Charter_Leyline>
+  <TM_AAc_Charter_LeylineDesc>Улучшения Атласа дают 5 очков вместо 3, а лекции дают +20% опыта Интеллекта.</TM_AAc_Charter_LeylineDesc>
+  <TM_AAc_Charter_Scriptorium>Гильдия скриптория</TM_AAc_Charter_Scriptorium>
+  <TM_AAc_Charter_ScriptoriumDesc>Снижает риск отката диссертации на 5% и добавляет +30 к рекорду томов.</TM_AAc_Charter_ScriptoriumDesc>
+  <TM_AAc_Charter_Elemental>Стихийный конклав</TM_AAc_Charter_Elemental>
+  <TM_AAc_Charter_ElementalDesc>Усиливает синергию комнат при сочетании Metamagic и Elemental Aether.</TM_AAc_Charter_ElementalDesc>
+  <TM_AAc_SymposiumLabel>Провести симпозиум</TM_AAc_SymposiumLabel>
+  <TM_AAc_SymposiumDesc>Преобразовать накопленное напряжение ({0}/100) и лекции ({1}) в общеколонийный отдых и всплеск знаний.</TM_AAc_SymposiumDesc>
+  <TM_AAc_SymposiumHosted>Симпозиум прошёл для {0} колонистов: +{1} очков (сброшено {2} напряжения).</TM_AAc_SymposiumHosted>
+  <TM_AAc_ThesisSafeLabel>Безопасная лекция</TM_AAc_ThesisSafeLabel>
+  <TM_AAc_ThesisSafeDesc>Стабильный черновик без риска (1x награда, 0% откат). Фиксируется вручную.</TM_AAc_ThesisSafeDesc>
+  <TM_AAc_ThesisRiskyLabel>Рискованная диссертация</TM_AAc_ThesisRiskyLabel>
+  <TM_AAc_ThesisRiskyDesc>В 3 раза быстрее с удвоением (1→2→4→8→16). Первый рывок несёт {0}% риск отката.</TM_AAc_ThesisRiskyDesc>
+  <TM_AAc_ThesisBankLabel>Зафиксировать (+{0})</TM_AAc_ThesisBankLabel>
+  <TM_AAc_ThesisBankDesc>Безопасно забрать накопленный черновик в очки Аккредитации прямо сейчас.</TM_AAc_ThesisBankDesc>
+  <TM_AAc_ThesisPushLabel>Рискнуть до +{0} ({1}%)</TM_AAc_ThesisPushLabel>
+  <TM_AAc_ThesisPushDesc>Поставить весь незафиксированный черновик на удвоение. Срыв сожжёт его ({0}% риск отката).</TM_AAc_ThesisPushDesc>
+  <TM_AAc_ThesisBanked>Черновик зафиксирован: +{0} очков Аккредитации!</TM_AAc_ThesisBanked>
+  <TM_AAc_ThesisBacklash>Откат диссертации! Сгорел черновик на {0} очков.</TM_AAc_ThesisBacklash>
+  <TM_AAc_ThesisInspectIdle>Ожидание — выберите безопасную лекцию или рискованную диссертацию.</TM_AAc_ThesisInspectIdle>
+  <TM_AAc_ThesisInspectFailed>Прошлая попытка сорвалась на шаге {0}/{1}.</TM_AAc_ThesisInspectFailed>
+  <TM_AAc_ThesisInspectActive>Режим: {0} • В банке: {1} (шаг {2}/{3}) • След. риск: {4}%</TM_AAc_ThesisInspectActive>
+  <TM_AAc_TrialBusy>На этой карте уже идёт испытание в другом круге.</TM_AAc_TrialBusy>
+  <TM_AAc_TrialPassed>Практический экзамен пройден! Получено +{0} очков Аккредитации за финал.</TM_AAc_TrialPassed>
+  <TM_AAc_TrialFailedSoClose>Испытание оборвалось на {0}% (рекорд: {1}%). Повтор в один клик.</TM_AAc_TrialFailedSoClose>
+  <TM_AAc_TrialBraceLabel>Блок!</TM_AAc_TrialBraceLabel>
+  <TM_AAc_TrialCounterLabel>Контратака!</TM_AAc_TrialCounterLabel>
+  <TM_AAc_TrialBraceDesc>Блокируйте во время замаха или контратакуйте в окне восстановления.</TM_AAc_TrialBraceDesc>
+  <TM_AAc_TrialStopLabel>Остановить</TM_AAc_TrialStopLabel>
+  <TM_AAc_TrialStopDesc>Безопасно завершить текущий экзамен.</TM_AAc_TrialStopDesc>
+  <TM_AAc_TrialRetryLabel>Мгновенный повтор</TM_AAc_TrialRetryLabel>
+  <TM_AAc_TrialRetryDesc>Начать заново сразу (прошлый: {0}%, лучший: {1}%).</TM_AAc_TrialRetryDesc>
+  <TM_AAc_StartTrialOption>Начать практический экзамен ({0})</TM_AAc_StartTrialOption>
+  <TM_AAc_TrialInspectActive>Волна {0}/{1} • Удары {2}/{3} • Фаза: {4} • Атака: {5}</TM_AAc_TrialInspectActive>
+  <TM_AAc_TrialInspectSoClose>Почти дотянул! {0}% (рекорд: {1}%).</TM_AAc_TrialInspectSoClose>
+  <TM_AAc_TrialInspectIdle>Готов к экзаменам (лучший результат: {0}%).</TM_AAc_TrialInspectIdle>
+  <TM_AAc_BeaconDispatchLabel>Запросить обмен ({0})</TM_AAc_BeaconDispatchLabel>
+  <TM_AAc_BeaconDispatchDesc>Потратить {0} очков Аккредитации для вызова запечатанного манускрипта.</TM_AAc_BeaconDispatchDesc>
+  <TM_AAc_BeaconDispatched>Маяк Академии вызвал поставку с запечатанным манускриптом!</TM_AAc_BeaconDispatched>
+  <TM_AAc_UnsealManuscript>Распечатать: {0}</TM_AAc_UnsealManuscript>
+  <TM_AAc_SealedCommon>{0} распечатывает манускрипт и находит полезные припасы и заметки (+2 очка).</TM_AAc_SealedCommon>
+  <TM_AAc_SealedJackpot>Джекпот! {0} находит редкую реликвию внутри запечатанного манускрипта (+6 очков)!</TM_AAc_SealedJackpot>
+  <TM_AAc_MemorialCreated>Создан Мемориальный Кодекс для {0} (сохранено {1}% пути).</TM_AAc_MemorialCreated>
+  <TM_AAc_MemorialInspect>В память о {0} • Достигнутый прогресс: {1}% (стадия {2})</TM_AAc_MemorialInspect>
+  <TM_AAc_MemorialStudied>{0} изучает Мемориальный Кодекс {1} ({2}% пути) и получает наследуемую решимость!</TM_AAc_MemorialStudied>
+  <TM_AAc_StudyMemorial>Изучить мемориал: {0}</TM_AAc_StudyMemorial>
 </LanguageData>

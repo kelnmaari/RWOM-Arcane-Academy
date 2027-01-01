@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+  <!-- ═══════════════ HEDIFFS ═══════════════ -->
   <HediffDef>
     <defName>TM_AAc_LessonBuffHD</defName>
     <label>arcane lecture</label>
@@ -46,10 +47,116 @@
     </stages>
   </HediffDef>
 
+  <HediffDef>
+    <defName>TM_AAc_GraduateSpikeHD</defName>
+    <label>academy triumph</label>
+    <description>A brief, blazing surge of confidence and focus after graduating an apprentice or mastering a lineage folio.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(1.0, 0.86, 0.36)</defaultLabelColor>
+    <isBad>false</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.2</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ResearchSpeed>0.35</ResearchSpeed>
+          <GlobalLearningFactor>0.30</GlobalLearningFactor>
+          <MoveSpeed>0.35</MoveSpeed>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>0.10</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AAc_SymposiumGlowHD</defName>
+    <label>symposium respite</label>
+    <description>Restored and inspired after an Arcane Symposium. Converts hard-won tension into clarity, rest, and learning pace.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.52, 0.94, 0.78)</defaultLabelColor>
+    <isBad>false</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.6</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <ResearchSpeed>0.25</ResearchSpeed>
+          <GlobalLearningFactor>0.20</GlobalLearningFactor>
+          <MentalBreakThreshold>-0.08</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AAc_CatchupInsightHD</defName>
+    <label>inherited resolve</label>
+    <description>Guided by a fallen mentor's Memorial Codex. Accelerates study until you reclaim the lost height.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.72, 0.78, 0.98)</defaultLabelColor>
+    <isBad>false</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.4</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <GlobalLearningFactor>0.35</GlobalLearningFactor>
+          <ResearchSpeed>0.15</ResearchSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>TM_AAc_ThesisStrainHD</defName>
+    <label>thesis backlash strain</label>
+    <description>Mental fatigue and arcane static from pushing an experimental thesis too far.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.96, 0.45, 0.42)</defaultLabelColor>
+    <isBad>true</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.0</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.12</offset>
+          </li>
+        </capMods>
+        <statOffsets>
+          <ResearchSpeed>-0.20</ResearchSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ═══════════════ BUILDINGS ═══════════════ -->
   <ThingDef ParentName="BuildingBase">
     <defName>TM_AAc_MentorLectern</defName>
     <label>mentor's lectern</label>
-    <description>An ornate mahogany-and-brass lectern that radiates scholarly focus to nearby colonists, granting Intellectual XP and the Arcane Lecture buff. Amplified by nearby Archive Bookcases and Unknown Aspects from RWoM: Metamagic.</description>
+    <description>An ornate mahogany-and-brass lectern that radiates scholarly focus to nearby colonists, granting Intellectual XP and the Arcane Lecture buff. Amplified by nearby Archive Bookcases, Relics, Bestiary Stands, and Unknown Aspects from RWoM: Metamagic. Also manages Mentor-Apprentice bonds, Academy Insights, Faculty Charters, and Arcane Symposiums.</description>
     <thingClass>TorannMagic.ArcaneAcademy.Building_MentorLectern</thingClass>
     <tickerType>Normal</tickerType>
     <size>(2,1)</size>
@@ -81,7 +188,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>TM_AAc_ArchiveBookcase</defName>
     <label>archive bookcase</label>
-    <description>A carved arcane bookshelf stocked with gilded spell tomes. Boosts nearby Mentor's Lecterns and beautifies study rooms.</description>
+    <description>A carved arcane bookshelf stocked with gilded spell tomes. Boosts nearby Mentor's Lecterns, tracks colony chronicle events, and transcribes Heirloom Grimoires or Master Folios.</description>
     <thingClass>TorannMagic.ArcaneAcademy.Building_ArchiveBookcase</thingClass>
     <size>(2,1)</size>
     <graphicData>
@@ -107,10 +214,103 @@
     <designationCategory>TM_RWoM</designationCategory>
   </ThingDef>
 
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AAc_ThesisDesk</defName>
+    <label>thesis desk</label>
+    <description>An experimental mahogany-and-brass workbench for drafting Academy theses. Choose a Safe Lecture (steady, no backlash) or a Risky Thesis (3x faster doubling draft that must be manually banked before a backlash wipes it).</description>
+    <thingClass>TorannMagic.ArcaneAcademy.Building_ThesisDesk</thingClass>
+    <tickerType>Normal</tickerType>
+    <size>(2,1)</size>
+    <graphicData>
+      <texPath>Buildings/ArcaneAcademy/ThesisDesk</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.2,2.2)</drawSize>
+      <shadowData><volume>(1.8,0.5,0.8)</volume></shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <statBases>
+      <MaxHitPoints>160</MaxHitPoints>
+      <WorkToBuild>1800</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>6</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog>60</WoodLog>
+      <Steel>30</Steel>
+      <RawMagicyte>35</RawMagicyte>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AAc_TrialCircle</defName>
+    <label>trial circle</label>
+    <description>A carved stone-and-brass dueling circle for non-lethal practical exams. Distinct telegraphed attacks let students brace and counter for Academy Insights, class XP, and instant retry on failure.</description>
+    <thingClass>TorannMagic.ArcaneAcademy.Building_TrialCircle</thingClass>
+    <tickerType>Normal</tickerType>
+    <size>(3,3)</size>
+    <graphicData>
+      <texPath>Buildings/ArcaneAcademy/TrialCircle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3.05,3.05)</drawSize>
+    </graphicData>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <fillPercent>0.0</fillPercent>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <WorkToBuild>2200</WorkToBuild>
+      <Flammability>0.0</Flammability>
+      <Beauty>8</Beauty>
+    </statBases>
+    <costList>
+      <BlocksGranite>60</BlocksGranite>
+      <Steel>20</Steel>
+      <RawMagicyte>30</RawMagicyte>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AAc_AcademyBeacon</defName>
+    <label>academy beacon</label>
+    <description>A resonating arcane signal pylon that spends Academy Insights to request Sealed Manuscripts and visiting exchange shipments, with extra bonuses alongside RWoM: Aether Trade or Voyages.</description>
+    <thingClass>TorannMagic.ArcaneAcademy.Building_AcademyBeacon</thingClass>
+    <tickerType>Never</tickerType>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Buildings/ArcaneAcademy/AcademyBeacon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.35,1.35)</drawSize>
+      <shadowData><volume>(0.55,0.65,0.55)</volume></shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>1600</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>10</Beauty>
+    </statBases>
+    <costList>
+      <Steel>35</Steel>
+      <RawMagicyte>45</RawMagicyte>
+      <Gold>5</Gold>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+  </ThingDef>
+
+  <!-- ═══════════════ ITEMS ═══════════════ -->
   <ThingDef ParentName="ResourceBase">
     <defName>TM_AAc_HeirloomGrimoire</defName>
     <label>heirloom grimoire</label>
-    <description>A sapphire-bound heirloom spellbook inscribed with accumulated arcane wisdom. Right-click with a colonist to study it for Heirloom Insight and Intellectual XP.</description>
+    <description>A sapphire-bound heirloom spellbook inscribed with accumulated arcane wisdom and colony lineage records. Right-click with a colonist to study it for Heirloom Insight, Intellectual XP, and lineage combo bonuses.</description>
     <graphicData>
       <texPath>Things/Item/ArcaneAcademy/HeirloomGrimoire</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -128,10 +328,86 @@
     <comps>
       <li Class="TorannMagic.ArcaneAcademy.CompProperties_HeirloomGrimoire">
         <intellectualXp>1800</intellectualXp>
+        <classXp>120</classXp>
+        <isMasterFolio>false</isMasterFolio>
       </li>
     </comps>
   </ThingDef>
 
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AAc_MasterFolio</defName>
+    <label>master folio</label>
+    <description>A grand gilded lineage tome transcribed from a full Archive and Academy Insights. Grants Heirloom Insight, a temporary Academy Triumph surge, heavy XP, and strong generation combo bonuses.</description>
+    <graphicData>
+      <texPath>Things/Item/ArcaneAcademy/MasterFolio</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>540</MarketValue>
+      <Mass>1.4</Mass>
+      <Flammability>0.35</Flammability>
+      <MaxHitPoints>110</MaxHitPoints>
+    </statBases>
+    <stackLimit>3</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="TorannMagic.ArcaneAcademy.CompProperties_HeirloomGrimoire">
+        <intellectualXp>3200</intellectualXp>
+        <classXp>260</classXp>
+        <isMasterFolio>true</isMasterFolio>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AAc_MemorialCodex</defName>
+    <label>memorial codex</label>
+    <description>A solemn remembrance tome crystallized when a gifted colonist falls. Preserves their honest progress and grants catch-up learning to students until they reclaim that lost height.</description>
+    <graphicData>
+      <texPath>Things/Item/ArcaneAcademy/MemorialCodex</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>180</MarketValue>
+      <Mass>1.0</Mass>
+      <Flammability>0.2</Flammability>
+      <MaxHitPoints>120</MaxHitPoints>
+    </statBases>
+    <stackLimit>1</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="TorannMagic.ArcaneAcademy.CompProperties_MemorialCodex" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_AAc_SealedManuscript</defName>
+    <label>sealed manuscript</label>
+    <description>A wax-sealed arcane dispatch scroll. Always contains useful supplies and study notes, with a rare chance (and soft guarantee) of uncovering an ancient jackpot relic or unknown aspect.</description>
+    <graphicData>
+      <texPath>Things/Item/ArcaneAcademy/SealedManuscript</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>160</MarketValue>
+      <Mass>0.4</Mass>
+      <Flammability>0.6</Flammability>
+      <MaxHitPoints>60</MaxHitPoints>
+    </statBases>
+    <stackLimit>10</stackLimit>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <comps>
+      <li Class="TorannMagic.ArcaneAcademy.CompProperties_SealedManuscript" />
+    </comps>
+  </ThingDef>
+
+  <!-- ═══════════════ RECIPES ═══════════════ -->
   <RecipeDef>
     <defName>TM_AAc_TranscribeGrimoire</defName>
     <label>transcribe heirloom grimoire</label>

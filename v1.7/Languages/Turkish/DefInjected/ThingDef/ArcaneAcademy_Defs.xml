@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <TM_AAc_MentorLectern.label>eğitmen kürsüsü</TM_AAc_MentorLectern.label>
-  <TM_AAc_MentorLectern.description>Yakındaki kolonistlere araştırma, öğrenme ve Zekâ deneyimi bonusu verir. Arşivler ve RWoM: Metamagic'teki Bilinmeyen Aspektlerle güçlenir.</TM_AAc_MentorLectern.description>
+  <TM_AAc_MentorLectern.label>mentor kürsüsü</TM_AAc_MentorLectern.label>
+  <TM_AAc_MentorLectern.description>Yakındaki kolonistlere araştırma, öğrenme ve Zekâ XP aurası yayar. Usta-çırak bağlarını, Akademi İçgörüsünü, tüzükleri ve sempozyumları yönetir.</TM_AAc_MentorLectern.description>
   <TM_AAc_ArchiveBookcase.label>arşiv kitaplığı</TM_AAc_ArchiveBookcase.label>
-  <TM_AAc_ArchiveBookcase.description>Yakındaki eğitmen kürsüsünü güçlendirir ve çalışma salonunu süsler.</TM_AAc_ArchiveBookcase.description>
-  <TM_AAc_HeirloomGrimoire.label>yadigâr grimoire</TM_AAc_HeirloomGrimoire.label>
-  <TM_AAc_HeirloomGrimoire.description>Bilgi yadigârı. İncelendiğinde «Yadigâr Sezgisi» ve Zekâ deneyimi kazandırır.</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_ArchiveBookcase.description>Yakındaki kürsüleri güçlendirir, koloni kayıtlarını tutar ve yadigâr büyü kitapları ya da usta folyolar kopyalar.</TM_AAc_ArchiveBookcase.description>
+  <TM_AAc_ThesisDesk.label>tez masası</TM_AAc_ThesisDesk.label>
+  <TM_AAc_ThesisDesk.description>Akademi tezleri hazırlamak için deneysel masa: geri tepmesiz güvenli ders veya elle kaydedilen 3 kat hızlı riskli tez.</TM_AAc_ThesisDesk.description>
+  <TM_AAc_TrialCircle.label>sınav çemberi</TM_AAc_TrialCircle.label>
+  <TM_AAc_TrialCircle.description>Ölümcül olmayan pratik sınavlar için taş ve pirinç çember. Önceden belli olan saldırılar ve anında tekrar sunar.</TM_AAc_TrialCircle.description>
+  <TM_AAc_AcademyBeacon.label>akademi işaretçisi</TM_AAc_AcademyBeacon.label>
+  <TM_AAc_AcademyBeacon.description>Mühürlü Elyazmaları ve değişim gönderimleri çağırmak için Akademi İçgörüsü harcayan gizemli kule.</TM_AAc_AcademyBeacon.description>
+  <TM_AAc_HeirloomGrimoire.label>yadigâr büyü kitabı</TM_AAc_HeirloomGrimoire.label>
+  <TM_AAc_HeirloomGrimoire.description>Soy kayıtlarını taşıyan safir ciltli kitap. İncelendiğinde Yadigâr İçgörüsü, Zekâ XP ve nesil seri bonusu verir.</TM_AAc_HeirloomGrimoire.description>
+  <TM_AAc_MasterFolio.label>usta folyo</TM_AAc_MasterFolio.label>
+  <TM_AAc_MasterFolio.description>Tam bir arşivden kopyalanan görkemli altın soy kitabı. Zafer artışı, içgörü ve yüksek XP kazandırır.</TM_AAc_MasterFolio.description>
+  <TM_AAc_MemorialCodex.label>anıt kodeksi</TM_AAc_MemorialCodex.label>
+  <TM_AAc_MemorialCodex.description>Yetenekli bir kolonist öldüğünde oluşan anıt kitap. Kayıp seviyeye yetişene kadar öğrencileri hızlandırır.</TM_AAc_MemorialCodex.description>
+  <TM_AAc_SealedManuscript.label>mühürlü elyazması</TM_AAc_SealedManuscript.label>
+  <TM_AAc_SealedManuscript.description>Mühürlü parşömen. Her zaman yararlı malzemeler içerir ve nadir (garantili) büyük ödül şansı taşır.</TM_AAc_SealedManuscript.description>
 </LanguageData>

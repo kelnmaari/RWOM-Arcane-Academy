@@ -1,14 +1,109 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <TM_AAc_LecternInspect>Archivos vinculados: {0}/2 • Sinergia de aspectos metamágicos: {1}</TM_AAc_LecternInspect>
-  <TM_AAc_ArchiveInspect>Refuerza los atriles de mentor cercanos (+aura de aprendizaje e investigación).</TM_AAc_ArchiveInspect>
+  <TM_AAc_LecternInspect>Archivos vinculados: {0}/2 • Sinergia Metamagic: {1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>Refuerza los Atriles del Mentor cercanos (+aura de aprendizaje e investigación).</TM_AAc_ArchiveInspect>
   <TM_AAc_StudyGrimoire>Estudiar {0}</TM_AAc_StudyGrimoire>
-  <TM_AAc_GrimoireStudied>¡{0} estudió el Grimorio familiar y obtuvo Perspicacia ancestral!</TM_AAc_GrimoireStudied>
-  <TM_AAc_InitiateApprentice>Iniciar a {0} en {1} (Fundamentos)</TM_AAc_InitiateApprentice>
-  <TM_AAc_InitiatedMessage>¡{0} inició a {1} en {2} (Fundamentos)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_GrimoireStudied>¡{0} estudió el tomo heredado y obtuvo Perspicacia Heredada!</TM_AAc_GrimoireStudied>
+  <TM_AAc_InitiateApprentice>Iniciar a {0} en {1} (Base)</TM_AAc_InitiateApprentice>
+  <TM_AAc_InitiatedMessage>¡{0} inició a {1} en {2} (Base)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_FormBondOption>Formar vínculo mentor-aprendiz con {0} ({1})</TM_AAc_FormBondOption>
+  <TM_AAc_BondFormedMessage>¡{0} comenzó a instruir a {1} en {2}!</TM_AAc_BondFormedMessage>
+  <TM_AAc_BondExamReady>¡{0} completó su práctica y está listo para el examen de graduación!</TM_AAc_BondExamReady>
   <TM_AAc_LecternSynergies>Sinergia de reliquia: {0} • Sinergia de bestiario: {1}</TM_AAc_LecternSynergies>
   <TM_AAc_ArchiveProgress>Entradas de crónica: {0}/{1}</TM_AAc_ArchiveProgress>
   <TM_AAc_TranscribeLabel>Transcribir grimorio heredado</TM_AAc_TranscribeLabel>
-  <TM_AAc_TranscribeDesc>Reúne avances de clase, mejoras del Atlas y hallazgos de reliquias en un Grimorio Heredado.</TM_AAc_TranscribeDesc>
+  <TM_AAc_TranscribeDesc>Reúne avances de clase, mejoras del Atlas y reliquias descubiertas en un Grimorio Heredado.</TM_AAc_TranscribeDesc>
   <TM_AAc_ArchiveTranscribed>¡El archivo completó un Grimorio Heredado!</TM_AAc_ArchiveTranscribed>
+  <TM_AAc_TranscribeMasterLabel>Transcribir folio maestro</TM_AAc_TranscribeMasterLabel>
+  <TM_AAc_TranscribeMasterDesc>Gasta {0} Puntos de Academia y entradas de crónica para crear un Folio Maestro con bonos de linaje.</TM_AAc_TranscribeMasterDesc>
+  <TM_AAc_MasterFolioTranscribed>¡El archivo completó un Folio Maestro!</TM_AAc_MasterFolioTranscribed>
+  <TM_AAc_LineageInspect>Autor: {0} • Gen {1} • Récord {2} • Racha x{3}</TM_AAc_LineageInspect>
+  <TM_AAc_LineageRecordBeat>¡{0} estableció un nuevo récord de linaje (Gen {1}, puntuación {2})!</TM_AAc_LineageRecordBeat>
+  <TM_AAc_RoomRoleLine>Rol de sala: {0}</TM_AAc_RoomRoleLine>
+  <TM_AAc_ShortcutActive>Conducto de sinergia del campus activo (-15% tiempo de tesis, aura extra)</TM_AAc_ShortcutActive>
+  <TM_AAc_Role_None>Sin asignar</TM_AAc_Role_None>
+  <TM_AAc_Role_StudyHall>Aula de estudio</TM_AAc_Role_StudyHall>
+  <TM_AAc_Role_Scriptorium>Scriptorium</TM_AAc_Role_Scriptorium>
+  <TM_AAc_Role_Gallery>Galería de especímenes</TM_AAc_Role_Gallery>
+  <TM_AAc_Role_ElementalLab>Laboratorio elemental</TM_AAc_Role_ElementalLab>
+  <TM_AAc_InsightsLine>Puntos de Academia: {0} • Tensión: {1}/100</TM_AAc_InsightsLine>
+  <TM_AAc_NeedInsights>Requiere {0} Puntos de Academia.</TM_AAc_NeedInsights>
+  <TM_AAc_CooldownHours>En espera ({0} h restantes).</TM_AAc_CooldownHours>
+  <TM_AAc_OpenLedgerLabel>Registro de Academia</TM_AAc_OpenLedgerLabel>
+  <TM_AAc_OpenLedgerDesc>Revisa Puntos de Academia, vínculos, cartas, récords de linaje y gastos.</TM_AAc_OpenLedgerDesc>
+  <TM_AAc_LedgerTitle>Registro de la Academia Arcana</TM_AAc_LedgerTitle>
+  <TM_AAc_LedgerSummary>Puntos: {0} (total: {1}) • Tensión: {2}/100 • Racha de linaje: x{3}</TM_AAc_LedgerSummary>
+  <TM_AAc_SpendSchoolBtn>Invertir en Archivo ({0})</TM_AAc_SpendSchoolBtn>
+  <TM_AAc_SpendSchoolDone>Puntos invertidos en el Archivo (+2 entradas de crónica).</TM_AAc_SpendSchoolDone>
+  <TM_AAc_SpendExternalBtn>Pedir Manuscrito Sellado ({0})</TM_AAc_SpendExternalBtn>
+  <TM_AAc_SpendExternalDone>Se solicitó un Manuscrito Sellado por envío académico.</TM_AAc_SpendExternalDone>
+  <TM_AAc_RequireBondRiteToggle>Exigir 3 Puntos para el rito de iniciación (más difícil)</TM_AAc_RequireBondRiteToggle>
+  <TM_AAc_SectionCharters>Cartas de Facultad Activas</TM_AAc_SectionCharters>
+  <TM_AAc_SectionBonds>Vínculos Mentor-Aprendiz</TM_AAc_SectionBonds>
+  <TM_AAc_SectionLineage>Récords de Linaje</TM_AAc_SectionLineage>
+  <TM_AAc_PickCharterLabel>Elegir carta (1 de 3)</TM_AAc_PickCharterLabel>
+  <TM_AAc_PickCharterDesc>Se alcanzó un hito de facultad. Pausa y elige una de tres cartas.</TM_AAc_PickCharterDesc>
+  <TM_AAc_CharterReadyMsg>¡La Academia alcanzó un hito! Abre el Atril del Mentor para elegir 1 de 3 cartas.</TM_AAc_CharterReadyMsg>
+  <TM_AAc_CharterWindowTitle>Elegir Carta de Facultad</TM_AAc_CharterWindowTitle>
+  <TM_AAc_CharterWindowSubtitle>Elige una carta para tu Academia. Las otras dos se perderán.</TM_AAc_CharterWindowSubtitle>
+  <TM_AAc_CharterPickBtn>Adoptar carta</TM_AAc_CharterPickBtn>
+  <TM_AAc_CharterPickedMsg>Carta de facultad adoptada: {0}.</TM_AAc_CharterPickedMsg>
+  <TM_AAc_Charter_Duelist>Plan de Duelista</TM_AAc_Charter_Duelist>
+  <TM_AAc_Charter_DuelistDesc>Las graduaciones dan +3 Puntos de Academia y mayores impulsos de triunfo.</TM_AAc_Charter_DuelistDesc>
+  <TM_AAc_Charter_Vanguard>Doctrina de Vanguardia</TM_AAc_Charter_Vanguard>
+  <TM_AAc_Charter_VanguardDesc>Prepara a magos y adeptos marciales para el frente en pruebas prácticas.</TM_AAc_Charter_VanguardDesc>
+  <TM_AAc_Charter_Counter>Prácticas de Contrahechizo</TM_AAc_Charter_Counter>
+  <TM_AAc_Charter_CounterDesc>Silenciar enemigos en eventos de Silencio Etérico da +1 Punto de Academia.</TM_AAc_Charter_CounterDesc>
+  <TM_AAc_Charter_Archivists>Archivistas de Campo</TM_AAc_Charter_Archivists>
+  <TM_AAc_Charter_ArchivistsDesc>Integra el bestiario y las notas de campo en las crónicas de la Academia.</TM_AAc_Charter_ArchivistsDesc>
+  <TM_AAc_Charter_Relics>Custodios de Reliquias</TM_AAc_Charter_Relics>
+  <TM_AAc_Charter_RelicsDesc>Resolver reliquias sin contragolpe da 6 Puntos de Academia en lugar de 4.</TM_AAc_Charter_RelicsDesc>
+  <TM_AAc_Charter_Carto>Cartógrafos de Expedición</TM_AAc_Charter_Carto>
+  <TM_AAc_Charter_CartoDesc>Los envíos del Faro Académico siempre incluyen botes comerciales o Magicita bruta.</TM_AAc_Charter_CartoDesc>
+  <TM_AAc_Charter_Leyline>Teóricos de Líneas Ley</TM_AAc_Charter_Leyline>
+  <TM_AAc_Charter_LeylineDesc>Las mejoras del Atlas dan 5 Puntos en vez de 3 y las lecciones +20% XP intelectual.</TM_AAc_Charter_LeylineDesc>
+  <TM_AAc_Charter_Scriptorium>Gremio del Scriptorium</TM_AAc_Charter_Scriptorium>
+  <TM_AAc_Charter_ScriptoriumDesc>Reduce el riesgo de fallo en tesis en 5% y suma +30 de récord a los tomos.</TM_AAc_Charter_ScriptoriumDesc>
+  <TM_AAc_Charter_Elemental>Cónclave Elemental</TM_AAc_Charter_Elemental>
+  <TM_AAc_Charter_ElementalDesc>Potencia las sinergias de sala combinando Metamagic y Elemental Aether.</TM_AAc_Charter_ElementalDesc>
+  <TM_AAc_SymposiumLabel>Celebrar simposio</TM_AAc_SymposiumLabel>
+  <TM_AAc_SymposiumDesc>Libera la tensión acumulada ({0}/100) y las lecciones ({1}) en un respiro de aprendizaje y moral.</TM_AAc_SymposiumDesc>
+  <TM_AAc_SymposiumHosted>Simposio celebrado para {0} colonos: +{1} Puntos ({2} de tensión liberada).</TM_AAc_SymposiumHosted>
+  <TM_AAc_ThesisSafeLabel>Lección segura</TM_AAc_ThesisSafeLabel>
+  <TM_AAc_ThesisSafeDesc>Borrador estable sin riesgo (1x recompensa, 0% fallo). Nunca se cobra solo.</TM_AAc_ThesisSafeDesc>
+  <TM_AAc_ThesisRiskyLabel>Tesis arriesgada</TM_AAc_ThesisRiskyLabel>
+  <TM_AAc_ThesisRiskyDesc>3x más rápida y duplicable (1→2→4→8→16). El primer impulso tiene {0}% de riesgo.</TM_AAc_ThesisRiskyDesc>
+  <TM_AAc_ThesisBankLabel>Guardar (+{0})</TM_AAc_ThesisBankLabel>
+  <TM_AAc_ThesisBankDesc>Asegura ahora mismo el borrador actual como Puntos de Academia.</TM_AAc_ThesisBankDesc>
+  <TM_AAc_ThesisPushLabel>Arriesgar a +{0} ({1}%)</TM_AAc_ThesisPushLabel>
+  <TM_AAc_ThesisPushDesc>Apuesta todo el borrador para duplicarlo. Si falla se pierde ({0}% riesgo).</TM_AAc_ThesisPushDesc>
+  <TM_AAc_ThesisBanked>¡Borrador guardado por +{0} Puntos de Academia!</TM_AAc_ThesisBanked>
+  <TM_AAc_ThesisBacklash>¡Contragolpe en la tesis! Se perdió un borrador de {0} Puntos.</TM_AAc_ThesisBacklash>
+  <TM_AAc_ThesisInspectIdle>En espera — elige Lección segura o Tesis arriesgada.</TM_AAc_ThesisInspectIdle>
+  <TM_AAc_ThesisInspectFailed>El último borrador colapsó en el paso {0}/{1}.</TM_AAc_ThesisInspectFailed>
+  <TM_AAc_ThesisInspectActive>Modo: {0} • Sin guardar: {1} (paso {2}/{3}) • Próx. riesgo: {4}%</TM_AAc_ThesisInspectActive>
+  <TM_AAc_TrialBusy>Ya hay otro círculo de pruebas activo en este mapa.</TM_AAc_TrialBusy>
+  <TM_AAc_TrialPassed>¡Prueba práctica superada! +{0} Puntos de Academia en la oleada final.</TM_AAc_TrialPassed>
+  <TM_AAc_TrialFailedSoClose>Prueba detenida al {0}% (mejor: {1}%). Reintenta al instante con un clic.</TM_AAc_TrialFailedSoClose>
+  <TM_AAc_TrialBraceLabel>¡Bloquear!</TM_AAc_TrialBraceLabel>
+  <TM_AAc_TrialCounterLabel>¡Contraatacar!</TM_AAc_TrialCounterLabel>
+  <TM_AAc_TrialBraceDesc>Bloquea durante la preparación o contraataca en la recuperación.</TM_AAc_TrialBraceDesc>
+  <TM_AAc_TrialStopLabel>Detener prueba</TM_AAc_TrialStopLabel>
+  <TM_AAc_TrialStopDesc>Finaliza con seguridad el examen actual.</TM_AAc_TrialStopDesc>
+  <TM_AAc_TrialRetryLabel>Reintento instantáneo</TM_AAc_TrialRetryLabel>
+  <TM_AAc_TrialRetryDesc>Reinicia de inmediato (último: {0}%, mejor: {1}%).</TM_AAc_TrialRetryDesc>
+  <TM_AAc_StartTrialOption>Iniciar prueba práctica ({0})</TM_AAc_StartTrialOption>
+  <TM_AAc_TrialInspectActive>Oleada {0}/{1} • Golpes {2}/{3} • Fase: {4} • Ataque: {5}</TM_AAc_TrialInspectActive>
+  <TM_AAc_TrialInspectSoClose>¡Tan cerca! Detenido al {0}% (mejor: {1}%).</TM_AAc_TrialInspectSoClose>
+  <TM_AAc_TrialInspectIdle>Listo para exámenes prácticos (mejor marca: {0}%).</TM_AAc_TrialInspectIdle>
+  <TM_AAc_BeaconDispatchLabel>Enviar intercambio ({0})</TM_AAc_BeaconDispatchLabel>
+  <TM_AAc_BeaconDispatchDesc>Gasta {0} Puntos de Academia para pedir un Manuscrito Sellado.</TM_AAc_BeaconDispatchDesc>
+  <TM_AAc_BeaconDispatched>¡El Faro Académico convocó un envío de Manuscrito Sellado!</TM_AAc_BeaconDispatched>
+  <TM_AAc_UnsealManuscript>Abrir sello: {0}</TM_AAc_UnsealManuscript>
+  <TM_AAc_SealedCommon>{0} abrió un manuscrito y halló suministros útiles y notas (+2 Puntos).</TM_AAc_SealedCommon>
+  <TM_AAc_SealedJackpot>¡Premio mayor! ¡{0} descubrió una reliquia rara en el Manuscrito Sellado (+6 Puntos)!</TM_AAc_SealedJackpot>
+  <TM_AAc_MemorialCreated>Códice Memorial preservado para {0} ({1}% de progreso registrado).</TM_AAc_MemorialCreated>
+  <TM_AAc_MemorialInspect>En memoria de {0} • Progreso registrado: {1}% (etapa {2})</TM_AAc_MemorialInspect>
+  <TM_AAc_MemorialStudied>{0} estudió el Códice Memorial de {1} ({2}%) y obtuvo determinación heredada.</TM_AAc_MemorialStudied>
+  <TM_AAc_StudyMemorial>Estudiar memorial: {0}</TM_AAc_StudyMemorial>
 </LanguageData>

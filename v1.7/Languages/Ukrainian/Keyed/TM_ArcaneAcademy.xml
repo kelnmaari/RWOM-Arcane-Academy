@@ -1,14 +1,109 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <TM_AAc_LecternInspect>Підключені архіви: {0}/2 • Синергія аспектів метамагії: {1}</TM_AAc_LecternInspect>
-  <TM_AAc_ArchiveInspect>Підсилює сусідні Кафедри наставника (+аура навчання й досліджень).</TM_AAc_ArchiveInspect>
-  <TM_AAc_StudyGrimoire>Вивчити {0}</TM_AAc_StudyGrimoire>
-  <TM_AAc_GrimoireStudied>{0} вивчив Родинний гримуар і отримав Родинне осяяння!</TM_AAc_GrimoireStudied>
-  <TM_AAc_InitiateApprentice>Посвятити {0} у «{1}» (Основи)</TM_AAc_InitiateApprentice>
-  <TM_AAc_InitiatedMessage>{0} посвятив(ла) {1} у «{2}» (Основи)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_LecternInspect>Архівів поруч: {0}/2 • Синергія з Metamagic: {1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>Підсилює найближчу кафедру наставника (бонус навчання і досліджень).</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>Вивчити: {0}</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} вивчає родинний том і отримує «Спадкове осяяння»!</TM_AAc_GrimoireStudied>
+  <TM_AAc_InitiateApprentice>Присвятити {0} у «{1}» (Основи)</TM_AAc_InitiateApprentice>
+  <TM_AAc_InitiatedMessage>{0} присвятив(ла) {1} у «{2}» (Основи)!</TM_AAc_InitiatedMessage>
+  <TM_AAc_FormBondOption>Укласти договір наставництва з {0} ({1})</TM_AAc_FormBondOption>
+  <TM_AAc_BondFormedMessage>{0} починає навчати {1} дисципліні «{2}»!</TM_AAc_BondFormedMessage>
+  <TM_AAc_BondExamReady>{0} завершує практику і готовий(а) до випускного іспиту!</TM_AAc_BondExamReady>
   <TM_AAc_LecternSynergies>Синергія з реліквією: {0} • Синергія зі стендом бестіарію: {1}</TM_AAc_LecternSynergies>
   <TM_AAc_ArchiveProgress>Записи хроніки: {0}/{1}</TM_AAc_ArchiveProgress>
-  <TM_AAc_TranscribeLabel>Переписати родовий грімуар</TM_AAc_TranscribeLabel>
-  <TM_AAc_TranscribeDesc>Зібрати накопичені прориви класів, вузли Атласу та знахідки реліквій у родовий грімуар.</TM_AAc_TranscribeDesc>
-  <TM_AAc_ArchiveTranscribed>Архів завершив створення родового грімуара!</TM_AAc_ArchiveTranscribed>
+  <TM_AAc_TranscribeLabel>Переписати родинний гримуар</TM_AAc_TranscribeLabel>
+  <TM_AAc_TranscribeDesc>Зібрати накопичені прориви класів, вузли Атласу і знахідки реліквій у родинний гримуар.</TM_AAc_TranscribeDesc>
+  <TM_AAc_ArchiveTranscribed>Архів завершив створення родинного гримуара!</TM_AAc_ArchiveTranscribed>
+  <TM_AAc_TranscribeMasterLabel>Переписати магістерський фоліант</TM_AAc_TranscribeMasterLabel>
+  <TM_AAc_TranscribeMasterDesc>Витратити {0} очок Акредитації та записи хроніки на великий магістерський фоліант із бонусами династії.</TM_AAc_TranscribeMasterDesc>
+  <TM_AAc_MasterFolioTranscribed>Архів завершив створення магістерського фоліанта!</TM_AAc_MasterFolioTranscribed>
+  <TM_AAc_LineageInspect>Автор: {0} • Покол. {1} • Рекорд {2} • Серія x{3}</TM_AAc_LineageInspect>
+  <TM_AAc_LineageRecordBeat>{0} встановлює новий рекорд династії (покол. {1}, рахунок {2})!</TM_AAc_LineageRecordBeat>
+  <TM_AAc_RoomRoleLine>Роль кімнати: {0}</TM_AAc_RoomRoleLine>
+  <TM_AAc_ShortcutActive>Прихована зв'язка кампусу активна (-15% часу дисертацій, бонус аури)</TM_AAc_ShortcutActive>
+  <TM_AAc_Role_None>Не призначена</TM_AAc_Role_None>
+  <TM_AAc_Role_StudyHall>Аудиторія</TM_AAc_Role_StudyHall>
+  <TM_AAc_Role_Scriptorium>Скрипторій</TM_AAc_Role_Scriptorium>
+  <TM_AAc_Role_Gallery>Галерея дивинок</TM_AAc_Role_Gallery>
+  <TM_AAc_Role_ElementalLab>Елементальна лабораторія</TM_AAc_Role_ElementalLab>
+  <TM_AAc_InsightsLine>Акредитація: {0} • Напруга: {1}/100</TM_AAc_InsightsLine>
+  <TM_AAc_NeedInsights>Потрібно {0} очок Акредитації.</TM_AAc_NeedInsights>
+  <TM_AAc_CooldownHours>Перезарядка (залишилось {0} год).</TM_AAc_CooldownHours>
+  <TM_AAc_OpenLedgerLabel>Книга Академії</TM_AAc_OpenLedgerLabel>
+  <TM_AAc_OpenLedgerDesc>Перегляд очок Акредитації, договорів наставників, хартій, рекордів династій і витрат.</TM_AAc_OpenLedgerDesc>
+  <TM_AAc_LedgerTitle>Книга Арканної Академії</TM_AAc_LedgerTitle>
+  <TM_AAc_LedgerSummary>Акредитація: {0} (всього: {1}) • Напруга: {2}/100 • Серія династії: x{3}</TM_AAc_LedgerSummary>
+  <TM_AAc_SpendSchoolBtn>Вкласти в Архів ({0})</TM_AAc_SpendSchoolBtn>
+  <TM_AAc_SpendSchoolDone>Очки вкладено в Архів (+2 записи хроніки).</TM_AAc_SpendSchoolDone>
+  <TM_AAc_SpendExternalBtn>Замовити запечатаний сувій ({0})</TM_AAc_SpendExternalBtn>
+  <TM_AAc_SpendExternalDone>Замовлено запечатаний манускрипт через обмін Академії.</TM_AAc_SpendExternalDone>
+  <TM_AAc_RequireBondRiteToggle>Вимагати 3 очки Акредитації для обряду посвячення (складніше)</TM_AAc_RequireBondRiteToggle>
+  <TM_AAc_SectionCharters>Активні хартії факультету</TM_AAc_SectionCharters>
+  <TM_AAc_SectionBonds>Договори наставників і учнів</TM_AAc_SectionBonds>
+  <TM_AAc_SectionLineage>Рекорди династій</TM_AAc_SectionLineage>
+  <TM_AAc_PickCharterLabel>Обрати хартію (1 з 3)</TM_AAc_PickCharterLabel>
+  <TM_AAc_PickCharterDesc>Досягнуто рубіж факультету! Поставте гру на паузу та оберіть 1 із 3 хартій.</TM_AAc_PickCharterDesc>
+  <TM_AAc_CharterReadyMsg>Академія досягла нового рубежу! Відкрийте кафедру наставника, щоб обрати 1 із 3 хартій.</TM_AAc_CharterReadyMsg>
+  <TM_AAc_CharterWindowTitle>Вибір хартії факультету</TM_AAc_CharterWindowTitle>
+  <TM_AAc_CharterWindowSubtitle>Оберіть одну хартію для Академії. Інші дві зникнуть.</TM_AAc_CharterWindowSubtitle>
+  <TM_AAc_CharterPickBtn>Прийняти хартію</TM_AAc_CharterPickBtn>
+  <TM_AAc_CharterPickedMsg>Прийнято хартію факультету: {0}.</TM_AAc_CharterPickedMsg>
+  <TM_AAc_Charter_Duelist>Підручник дуелянта</TM_AAc_Charter_Duelist>
+  <TM_AAc_Charter_DuelistDesc>Випуск учня дає +3 очки Акредитації та підсилює приплив тріумфу.</TM_AAc_Charter_DuelistDesc>
+  <TM_AAc_Charter_Vanguard>Доктрина авангарду</TM_AAc_Charter_Vanguard>
+  <TM_AAc_Charter_VanguardDesc>Готує магів і бійців до дисципліни передової у практичних випробуваннях.</TM_AAc_Charter_VanguardDesc>
+  <TM_AAc_Charter_Counter>Тренування контрзаклять</TM_AAc_Charter_Counter>
+  <TM_AAc_Charter_CounterDesc>Придушення ворогів у подіях Тиші Ефіру приносить +1 очко Акредитації.</TM_AAc_Charter_CounterDesc>
+  <TM_AAc_Charter_Archivists>Польові архівісти</TM_AAc_Charter_Archivists>
+  <TM_AAc_Charter_ArchivistsDesc>Тісніше пов'язує бестіарій та експедиційні нотатки з хронікою Академії.</TM_AAc_Charter_ArchivistsDesc>
+  <TM_AAc_Charter_Relics>Охоронці реліквій</TM_AAc_Charter_Relics>
+  <TM_AAc_Charter_RelicsDesc>Розкриття реліквій без відкату дає 6 очок Акредитації замість 4.</TM_AAc_Charter_RelicsDesc>
+  <TM_AAc_Charter_Carto>Картографи експедицій</TM_AAc_Charter_Carto>
+  <TM_AAc_Charter_CartoDesc>Відправлення через Маяк Академії завжди додає каністри або сирий магіцит.</TM_AAc_Charter_CartoDesc>
+  <TM_AAc_Charter_Leyline>Теоретики лей-ліній</TM_AAc_Charter_Leyline>
+  <TM_AAc_Charter_LeylineDesc>Покращення Атласу дають 5 очок замість 3, а лекції дають +20% досвіду Інтелекту.</TM_AAc_Charter_LeylineDesc>
+  <TM_AAc_Charter_Scriptorium>Гільдія скрипторію</TM_AAc_Charter_Scriptorium>
+  <TM_AAc_Charter_ScriptoriumDesc>Зменшує ризик відкату дисертації на 5% і додає +30 до рекорду томів.</TM_AAc_Charter_ScriptoriumDesc>
+  <TM_AAc_Charter_Elemental>Стихійний конклав</TM_AAc_Charter_Elemental>
+  <TM_AAc_Charter_ElementalDesc>Підсилює синергію кімнат при поєднанні Metamagic та Elemental Aether.</TM_AAc_Charter_ElementalDesc>
+  <TM_AAc_SymposiumLabel>Провести симпозіум</TM_AAc_SymposiumLabel>
+  <TM_AAc_SymposiumDesc>Перетворити накопичену напругу ({0}/100) та лекції ({1}) на відпочинок і сплеск знань.</TM_AAc_SymposiumDesc>
+  <TM_AAc_SymposiumHosted>Симпозіум проведено для {0} колоністів: +{1} очок (скинуто {2} напруги).</TM_AAc_SymposiumHosted>
+  <TM_AAc_ThesisSafeLabel>Безпечна лекція</TM_AAc_ThesisSafeLabel>
+  <TM_AAc_ThesisSafeDesc>Стабільна чернетка без ризику (1x нагорода, 0% відкат). Фіксується вручну.</TM_AAc_ThesisSafeDesc>
+  <TM_AAc_ThesisRiskyLabel>Ризикована дисертація</TM_AAc_ThesisRiskyLabel>
+  <TM_AAc_ThesisRiskyDesc>У 3 рази швидше з подвоєнням (1→2→4→8→16). Перший крок несе {0}% ризику відкату.</TM_AAc_ThesisRiskyDesc>
+  <TM_AAc_ThesisBankLabel>Зафіксувати (+{0})</TM_AAc_ThesisBankLabel>
+  <TM_AAc_ThesisBankDesc>Безпечно забрати накопичену чернетку в очки Акредитації прямо зараз.</TM_AAc_ThesisBankDesc>
+  <TM_AAc_ThesisPushLabel>Ризикнути до +{0} ({1}%)</TM_AAc_ThesisPushLabel>
+  <TM_AAc_ThesisPushDesc>Поставити всю незафіксовану чернетку на подвоєння. Зрив спалить її ({0}% ризику відкату).</TM_AAc_ThesisPushDesc>
+  <TM_AAc_ThesisBanked>Чернетку зафіксовано: +{0} очок Акредитації!</TM_AAc_ThesisBanked>
+  <TM_AAc_ThesisBacklash>Відкат дисертації! Втрачено чернетку на {0} очок.</TM_AAc_ThesisBacklash>
+  <TM_AAc_ThesisInspectIdle>Очікування — оберіть безпечну лекцію або ризиковану дисертацію.</TM_AAc_ThesisInspectIdle>
+  <TM_AAc_ThesisInspectFailed>Минула спроба зірвалась на кроці {0}/{1}.</TM_AAc_ThesisInspectFailed>
+  <TM_AAc_ThesisInspectActive>Режим: {0} • У банку: {1} (крок {2}/{3}) • Наст. ризик: {4}%</TM_AAc_ThesisInspectActive>
+  <TM_AAc_TrialBusy>На цій карті вже триває випробування в іншому колі.</TM_AAc_TrialBusy>
+  <TM_AAc_TrialPassed>Практичний іспит складено! Отримано +{0} очок Акредитації за фінал.</TM_AAc_TrialPassed>
+  <TM_AAc_TrialFailedSoClose>Випробування зупинилося на {0}% (рекорд: {1}%). Повтор в один клік.</TM_AAc_TrialFailedSoClose>
+  <TM_AAc_TrialBraceLabel>Блок!</TM_AAc_TrialBraceLabel>
+  <TM_AAc_TrialCounterLabel>Контратака!</TM_AAc_TrialCounterLabel>
+  <TM_AAc_TrialBraceDesc>Блокуйте під час замаху або контратакуйте у вікні відновлення.</TM_AAc_TrialBraceDesc>
+  <TM_AAc_TrialStopLabel>Зупинити</TM_AAc_TrialStopLabel>
+  <TM_AAc_TrialStopDesc>Безпечно завершити поточний іспит.</TM_AAc_TrialStopDesc>
+  <TM_AAc_TrialRetryLabel>Миттєвий повтор</TM_AAc_TrialRetryLabel>
+  <TM_AAc_TrialRetryDesc>Почати заново одразу (минулий: {0}%, найкращий: {1}%).</TM_AAc_TrialRetryDesc>
+  <TM_AAc_StartTrialOption>Почати практичний іспит ({0})</TM_AAc_StartTrialOption>
+  <TM_AAc_TrialInspectActive>Хвиля {0}/{1} • Удари {2}/{3} • Фаза: {4} • Атака: {5}</TM_AAc_TrialInspectActive>
+  <TM_AAc_TrialInspectSoClose>Майже! {0}% (рекорд: {1}%).</TM_AAc_TrialInspectSoClose>
+  <TM_AAc_TrialInspectIdle>Готово до іспитів (найкращий результат: {0}%).</TM_AAc_TrialInspectIdle>
+  <TM_AAc_BeaconDispatchLabel>Запросити обмін ({0})</TM_AAc_BeaconDispatchLabel>
+  <TM_AAc_BeaconDispatchDesc>Витратити {0} очок Акредитації для виклику запечатаного манускрипта.</TM_AAc_BeaconDispatchDesc>
+  <TM_AAc_BeaconDispatched>Маяк Академії викликав поставку із запечатаним манускриптом!</TM_AAc_BeaconDispatched>
+  <TM_AAc_UnsealManuscript>Розпечатати: {0}</TM_AAc_UnsealManuscript>
+  <TM_AAc_SealedCommon>{0} розпечатує манускрипт і знаходить корисні припаси та нотатки (+2 очка).</TM_AAc_SealedCommon>
+  <TM_AAc_SealedJackpot>Джекпот! {0} знаходить рідкісну реліквію у запечатаному манускрипті (+6 очок)!</TM_AAc_SealedJackpot>
+  <TM_AAc_MemorialCreated>Створено Меморіальний Кодекс для {0} (збережено {1}% шляху).</TM_AAc_MemorialCreated>
+  <TM_AAc_MemorialInspect>У пам'ять про {0} • Досягнутий прогрес: {1}% (стадія {2})</TM_AAc_MemorialInspect>
+  <TM_AAc_MemorialStudied>{0} вивчає Меморіальний Кодекс {1} ({2}% шляху) і отримує успадковану рішучість!</TM_AAc_MemorialStudied>
+  <TM_AAc_StudyMemorial>Вивчити меморіал: {0}</TM_AAc_StudyMemorial>
 </LanguageData>

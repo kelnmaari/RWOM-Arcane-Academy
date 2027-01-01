@@ -1,14 +1,109 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <TM_AAc_LecternInspect>Bağlı arşivler: {0}/2 • Metamagic aspekt sinerjisi: {1}</TM_AAc_LecternInspect>
-  <TM_AAc_ArchiveInspect>Yakındaki Eğitmen Kürsülerini destekler (+öğrenme &amp; araştırma aurası).</TM_AAc_ArchiveInspect>
-  <TM_AAc_StudyGrimoire>{0} incele</TM_AAc_StudyGrimoire>
-  <TM_AAc_GrimoireStudied>{0} Yadigâr Grimoire'ı inceledi ve Yadigâr Sezgisi kazandı!</TM_AAc_GrimoireStudied>
+  <TM_AAc_LecternInspect>Bağlı arşivler: {0}/2 • Metamagic sinerjisi: {1}</TM_AAc_LecternInspect>
+  <TM_AAc_ArchiveInspect>Yakındaki Mentor Kürsülerini güçlendirir (+öğrenme ve araştırma aurası).</TM_AAc_ArchiveInspect>
+  <TM_AAc_StudyGrimoire>Çalış: {0}</TM_AAc_StudyGrimoire>
+  <TM_AAc_GrimoireStudied>{0} yadigâr kitabı inceledi ve Yadigâr İçgörüsü kazandı!</TM_AAc_GrimoireStudied>
   <TM_AAc_InitiateApprentice>{0} kişisini {1} (Temel) yoluna başlat</TM_AAc_InitiateApprentice>
   <TM_AAc_InitiatedMessage>{0}, {1} kişisini {2} (Temel) yoluna başlattı!</TM_AAc_InitiatedMessage>
-  <TM_AAc_LecternSynergies>Kalıntı sinerjisi: {0} • Bestiary stand sinerjisi: {1}</TM_AAc_LecternSynergies>
-  <TM_AAc_ArchiveProgress>Arşiv kayıtları: {0}/{1}</TM_AAc_ArchiveProgress>
-  <TM_AAc_TranscribeLabel>Yadigar büyü kitabını yaz</TM_AAc_TranscribeLabel>
-  <TM_AAc_TranscribeDesc>Biriken sınıf atılımlarını, Atlas yükseltmelerini ve kalıntı keşiflerini bir Yadigar Büyü Kitabına dönüştür.</TM_AAc_TranscribeDesc>
-  <TM_AAc_ArchiveTranscribed>Arşiv bir Yadigar Büyü Kitabını tamamladı!</TM_AAc_ArchiveTranscribed>
+  <TM_AAc_FormBondOption>{0} ile usta-çırak bağı kur ({1})</TM_AAc_FormBondOption>
+  <TM_AAc_BondFormedMessage>{0}, {1} kişisini {2} alanında eğitmeye başladı!</TM_AAc_BondFormedMessage>
+  <TM_AAc_BondExamReady>{0} pratiğini tamamladı ve mezuniyet sınavına hazır!</TM_AAc_BondExamReady>
+  <TM_AAc_LecternSynergies>Kalıntı aurası sinerjisi: {0} • Hayvanlık standı sinerjisi: {1}</TM_AAc_LecternSynergies>
+  <TM_AAc_ArchiveProgress>Kayıt girdileri: {0}/{1}</TM_AAc_ArchiveProgress>
+  <TM_AAc_TranscribeLabel>Yadigâr kopyala</TM_AAc_TranscribeLabel>
+  <TM_AAc_TranscribeDesc>Biriken sınıf atılımlarını, Atlas geliştirmelerini ve kalıntı keşiflerini bir Yadigâr Büyü Kitabına bağla.</TM_AAc_TranscribeDesc>
+  <TM_AAc_ArchiveTranscribed>Arşiv bir Yadigâr Büyü Kitabını tamamladı!</TM_AAc_ArchiveTranscribed>
+  <TM_AAc_TranscribeMasterLabel>Usta folyo kopyala</TM_AAc_TranscribeMasterLabel>
+  <TM_AAc_TranscribeMasterDesc>Soy bonusları olan görkemli bir Usta Folyo için {0} Akademi İçgörüsü ve kayıt harca.</TM_AAc_TranscribeMasterDesc>
+  <TM_AAc_MasterFolioTranscribed>Arşiv bir Usta Folyoyu tamamladı!</TM_AAc_MasterFolioTranscribed>
+  <TM_AAc_LineageInspect>Yazar: {0} • Nesil {1} • Rekor {2} • Seri x{3}</TM_AAc_LineageInspect>
+  <TM_AAc_LineageRecordBeat>{0} yeni bir soy rekoru kırdı (Nesil {1}, puan {2})!</TM_AAc_LineageRecordBeat>
+  <TM_AAc_RoomRoleLine>Oda rolü: {0}</TM_AAc_RoomRoleLine>
+  <TM_AAc_ShortcutActive>Kampüs sinerji kanalı aktif (-%15 tez süresi, ek aura)</TM_AAc_ShortcutActive>
+  <TM_AAc_Role_None>Atanmamış</TM_AAc_Role_None>
+  <TM_AAc_Role_StudyHall>Çalışma Salonu</TM_AAc_Role_StudyHall>
+  <TM_AAc_Role_Scriptorium>Skriptoryum</TM_AAc_Role_Scriptorium>
+  <TM_AAc_Role_Gallery>Örnek Galerisi</TM_AAc_Role_Gallery>
+  <TM_AAc_Role_ElementalLab>Element Laboratuvarı</TM_AAc_Role_ElementalLab>
+  <TM_AAc_InsightsLine>Akademi İçgörüsü: {0} • Gerilim: {1}/100</TM_AAc_InsightsLine>
+  <TM_AAc_NeedInsights>{0} Akademi İçgörüsü gerekli.</TM_AAc_NeedInsights>
+  <TM_AAc_CooldownHours>Beklemede ({0} sa kaldı).</TM_AAc_CooldownHours>
+  <TM_AAc_OpenLedgerLabel>Akademi defteri</TM_AAc_OpenLedgerLabel>
+  <TM_AAc_OpenLedgerDesc>Akademi İçgörüsü, usta-çırak bağları, tüzükler, soy rekorları ve harcamaları görüntüle.</TM_AAc_OpenLedgerDesc>
+  <TM_AAc_LedgerTitle>Gizemli Akademi Defteri</TM_AAc_LedgerTitle>
+  <TM_AAc_LedgerSummary>İçgörü: {0} (toplam: {1}) • Gerilim: {2}/100 • Soy serisi: x{3}</TM_AAc_LedgerSummary>
+  <TM_AAc_SpendSchoolBtn>Arşive yatır ({0})</TM_AAc_SpendSchoolBtn>
+  <TM_AAc_SpendSchoolDone>İçgörü Arşive yatırıldı (+2 kayıt girdisi).</TM_AAc_SpendSchoolDone>
+  <TM_AAc_SpendExternalBtn>Mühürlü Elyazması iste ({0})</TM_AAc_SpendExternalBtn>
+  <TM_AAc_SpendExternalDone>Akademi değişimiyle Mühürlü Elyazması istendi.</TM_AAc_SpendExternalDone>
+  <TM_AAc_RequireBondRiteToggle>Başlatma töreni için 3 İçgörü iste (daha zor)</TM_AAc_RequireBondRiteToggle>
+  <TM_AAc_SectionCharters>Etkin Fakülte Tüzükleri</TM_AAc_SectionCharters>
+  <TM_AAc_SectionBonds>Usta-Çırak Bağları</TM_AAc_SectionBonds>
+  <TM_AAc_SectionLineage>Soy Rekorları</TM_AAc_SectionLineage>
+  <TM_AAc_PickCharterLabel>Tüzük seç (3’ten 1)</TM_AAc_PickCharterLabel>
+  <TM_AAc_PickCharterDesc>Fakülte dönüm noktası hazır. Duraklat ve üç tüzükten birini seç.</TM_AAc_PickCharterDesc>
+  <TM_AAc_CharterReadyMsg>Akademi bir dönüm noktasına ulaştı! 3 tüzükten 1’ini seçmek için Kürsüyü açın.</TM_AAc_CharterReadyMsg>
+  <TM_AAc_CharterWindowTitle>Fakülte Tüzüğü Seç</TM_AAc_CharterWindowTitle>
+  <TM_AAc_CharterWindowSubtitle>Akademini şekillendirecek bir tüzük seç. Diğer ikisi kaybolur.</TM_AAc_CharterWindowSubtitle>
+  <TM_AAc_CharterPickBtn>Tüzüğü benimse</TM_AAc_CharterPickBtn>
+  <TM_AAc_CharterPickedMsg>Fakülte tüzüğü benimsendi: {0}.</TM_AAc_CharterPickedMsg>
+  <TM_AAc_Charter_Duelist>Düellocu Müfredatı</TM_AAc_Charter_Duelist>
+  <TM_AAc_Charter_DuelistDesc>Çırak mezuniyetleri +3 ek Akademi İçgörüsü ve daha güçlü zafer artışı verir.</TM_AAc_Charter_DuelistDesc>
+  <TM_AAc_Charter_Vanguard>Öncü Doktrini</TM_AAc_Charter_Vanguard>
+  <TM_AAc_Charter_VanguardDesc>Pratik sınavlarda büyücüleri ve dövüşçüleri ön hat disiplinine hazırlar.</TM_AAc_Charter_VanguardDesc>
+  <TM_AAc_Charter_Counter>Karşıbüyü Talimi</TM_AAc_Charter_Counter>
+  <TM_AAc_Charter_CounterDesc>Eter Sessizliği olaylarında düşman susturmak +1 Akademi İçgörüsü verir.</TM_AAc_Charter_CounterDesc>
+  <TM_AAc_Charter_Archivists>Saha Arşivcileri</TM_AAc_Charter_Archivists>
+  <TM_AAc_Charter_ArchivistsDesc>Hayvanlık ve keşif notlarını Akademi kayıtlarına daha derin bağlar.</TM_AAc_Charter_ArchivistsDesc>
+  <TM_AAc_Charter_Relics>Kalıntı Muhafızları</TM_AAc_Charter_Relics>
+  <TM_AAc_Charter_RelicsDesc>Kalıntıları geri tepmesiz çözmek 4 yerine 6 Akademi İçgörüsü verir.</TM_AAc_Charter_RelicsDesc>
+  <TM_AAc_Charter_Carto>Sefer Haritacıları</TM_AAc_Charter_Carto>
+  <TM_AAc_Charter_CartoDesc>Akademi İşaretçisi gönderimleri her zaman ticaret tüpü veya Ham Majisit içerir.</TM_AAc_Charter_CartoDesc>
+  <TM_AAc_Charter_Leyline>Ley Hattı Teorisyenleri</TM_AAc_Charter_Leyline>
+  <TM_AAc_Charter_LeylineDesc>Atlas geliştirmeleri 3 yerine 5 İçgörü, dersler +%20 Zekâ XP verir.</TM_AAc_Charter_LeylineDesc>
+  <TM_AAc_Charter_Scriptorium>Skriptoryum Loncası</TM_AAc_Charter_Scriptorium>
+  <TM_AAc_Charter_ScriptoriumDesc>Riskli tez geri tepme şansını %5 düşürür ve kitap puanına +30 ekler.</TM_AAc_Charter_ScriptoriumDesc>
+  <TM_AAc_Charter_Elemental>Element Konklavı</TM_AAc_Charter_Elemental>
+  <TM_AAc_Charter_ElementalDesc>Metamagic ve Elemental Aether eşleştirildiğinde oda sinerjilerini artırır.</TM_AAc_Charter_ElementalDesc>
+  <TM_AAc_SymposiumLabel>Sempozyum düzenle</TM_AAc_SymposiumLabel>
+  <TM_AAc_SymposiumDesc>Biriken gerilimi ({0}/100) ve dersleri ({1}) koloni çapında dinlenme ve öğrenmeye dönüştür.</TM_AAc_SymposiumDesc>
+  <TM_AAc_SymposiumHosted>{0} kolonist için sempozyum düzenlendi: +{1} İçgörü ({2} gerilim boşaltıldı).</TM_AAc_SymposiumHosted>
+  <TM_AAc_ThesisSafeLabel>Güvenli ders</TM_AAc_ThesisSafeLabel>
+  <TM_AAc_ThesisSafeDesc>Düşük riskli, sabit taslak (1x ödül, %0 geri tepme). Elle kaydedilir.</TM_AAc_ThesisSafeDesc>
+  <TM_AAc_ThesisRiskyLabel>Riskli tez</TM_AAc_ThesisRiskyLabel>
+  <TM_AAc_ThesisRiskyDesc>3 kat hızlı ikiye katlanan taslak (1→2→4→8→16). İlk hamlede %{0} risk.</TM_AAc_ThesisRiskyDesc>
+  <TM_AAc_ThesisBankLabel>Kaydet (+{0})</TM_AAc_ThesisBankLabel>
+  <TM_AAc_ThesisBankDesc>Mevcut taslağı hemen Akademi İçgörüsü olarak güvenceye al.</TM_AAc_ThesisBankDesc>
+  <TM_AAc_ThesisPushLabel>+{0} için zorla (%{1})</TM_AAc_ThesisPushLabel>
+  <TM_AAc_ThesisPushDesc>İkiye katlamak için tüm taslağı riske at. Hata hepsini siler (%{0} risk).</TM_AAc_ThesisPushDesc>
+  <TM_AAc_ThesisBanked>Tez taslağı kaydedildi: +{0} Akademi İçgörüsü!</TM_AAc_ThesisBanked>
+  <TM_AAc_ThesisBacklash>Tez geri tepmesi! {0} İçgörü değerindeki taslak kayboldu.</TM_AAc_ThesisBacklash>
+  <TM_AAc_ThesisInspectIdle>Boşta — Güvenli ders veya Riskli tez seçin.</TM_AAc_ThesisInspectIdle>
+  <TM_AAc_ThesisInspectFailed>Son taslak {0}/{1} adımında çöktü.</TM_AAc_ThesisInspectFailed>
+  <TM_AAc_ThesisInspectActive>Mod: {0} • Kaydedilmemiş: {1} (adım {2}/{3}) • Sonraki risk: %{4}</TM_AAc_ThesisInspectActive>
+  <TM_AAc_TrialBusy>Bu haritada başka bir sınav çemberi zaten etkin.</TM_AAc_TrialBusy>
+  <TM_AAc_TrialPassed>Pratik sınav geçildi! Son dalgada +{0} Akademi İçgörüsü kazanıldı.</TM_AAc_TrialPassed>
+  <TM_AAc_TrialFailedSoClose>Sınav %{0} ilerlemede durdu (en iyi: %{1}). Tek tıkla yeniden dene.</TM_AAc_TrialFailedSoClose>
+  <TM_AAc_TrialBraceLabel>Blokla!</TM_AAc_TrialBraceLabel>
+  <TM_AAc_TrialCounterLabel>Karşı saldırı!</TM_AAc_TrialCounterLabel>
+  <TM_AAc_TrialBraceDesc>Hazırlıkta blokla veya toparlanma aralığında karşı saldırı yap.</TM_AAc_TrialBraceDesc>
+  <TM_AAc_TrialStopLabel>Sınavı durdur</TM_AAc_TrialStopLabel>
+  <TM_AAc_TrialStopDesc>Mevcut pratik sınavı güvenle sonlandır.</TM_AAc_TrialStopDesc>
+  <TM_AAc_TrialRetryLabel>Anında tekrarla</TM_AAc_TrialRetryLabel>
+  <TM_AAc_TrialRetryDesc>Hemen yeniden başlat (son: %{0}, en iyi: %{1}).</TM_AAc_TrialRetryDesc>
+  <TM_AAc_StartTrialOption>Pratik sınavı başlat ({0})</TM_AAc_StartTrialOption>
+  <TM_AAc_TrialInspectActive>Dalga {0}/{1} • İsabet {2}/{3} • Aşama: {4} • Saldırı: {5}</TM_AAc_TrialInspectActive>
+  <TM_AAc_TrialInspectSoClose>Çok yakındı! %{0}’de durdu (en iyi: %{1}).</TM_AAc_TrialInspectSoClose>
+  <TM_AAc_TrialInspectIdle>Pratik sınavlara hazır (en iyi rekor: %{0}).</TM_AAc_TrialInspectIdle>
+  <TM_AAc_BeaconDispatchLabel>Değişim gönder ({0})</TM_AAc_BeaconDispatchLabel>
+  <TM_AAc_BeaconDispatchDesc>Mühürlü Elyazması değişimi çağırmak için {0} Akademi İçgörüsü harca.</TM_AAc_BeaconDispatchDesc>
+  <TM_AAc_BeaconDispatched>Akademi İşaretçisi bir Mühürlü Elyazması gönderimi çağırdı!</TM_AAc_BeaconDispatched>
+  <TM_AAc_UnsealManuscript>Mührü aç: {0}</TM_AAc_UnsealManuscript>
+  <TM_AAc_SealedCommon>{0} bir elyazması açtı ve yararlı malzeme ile notlar buldu (+2 İçgörü).</TM_AAc_SealedCommon>
+  <TM_AAc_SealedJackpot>Büyük ödül! {0} Mühürlü Elyazmasının içinden nadir bir kalıntı çıkardı (+6 İçgörü)!</TM_AAc_SealedJackpot>
+  <TM_AAc_MemorialCreated>{0} için Anıt Kodeksi korundu (%{1} ilerleme kaydedildi).</TM_AAc_MemorialCreated>
+  <TM_AAc_MemorialInspect>{0} anısına • Kaydedilen ilerleme: %{1} (aşama {2})</TM_AAc_MemorialInspect>
+  <TM_AAc_MemorialStudied>{0}, {1} adlı kişinin Anıt Kodeksini (%{2}) inceledi ve miras kararlılık kazandı!</TM_AAc_MemorialStudied>
+  <TM_AAc_StudyMemorial>Anıtı incele: {0}</TM_AAc_StudyMemorial>
 </LanguageData>
