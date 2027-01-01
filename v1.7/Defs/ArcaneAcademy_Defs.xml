@@ -416,8 +416,8 @@
     <workAmount>2400</workAmount>
     <workSpeedStat>ResearchSpeed</workSpeedStat>
     <recipeUsers>
-      <li>SimpleResearchBench</li>
-      <li>HiTechResearchBench</li>
+      <li>TableMagicPrinter</li>
+      <li>TableArcaneForge</li>
     </recipeUsers>
     <ingredients>
       <li><filter><thingDefs><li>TM_Manaweave</li></thingDefs></filter><count>10</count></li>
